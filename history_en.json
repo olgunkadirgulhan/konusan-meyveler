@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261021-134813",
-      "format": "short",
-      "template": "confessional",
-      "topic": "trick-or-treating",
-      "title": "The Fruits Ruin Halloween For Trick-or-Treaters 🎃😭",
-      "date": "2026-10-21 13:50"
-    },
-    {
       "id": "short_20261021-175212",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "the office potluck",
       "title": "Chili Pepper ruined Orange's office potluck flex 🌶️🍊",
       "date": "2026-11-28 13:51"
+    },
+    {
+      "id": "long_20261128-174821",
+      "format": "long",
+      "template": "fruit_villa",
+      "topic": "organic vs regular price tag",
+      "title": "Avocado Faked His Organic Sticker on a Dating Show 🥑🏷️",
+      "date": "2026-11-28 17:55"
     }
   ],
   "bank_used": []
