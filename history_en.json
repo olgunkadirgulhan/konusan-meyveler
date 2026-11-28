@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261021-205004",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "running late for morning class",
-      "title": "Banana Sues Strawberry For Running Late to Morning Class 🍌⚖️",
-      "date": "2026-10-21 20:51"
-    },
-    {
       "id": "short_20261022-134831",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "road trip",
       "title": "Watermelon Got Sued for Ruining the Road Trip 🍉⚖️",
       "date": "2026-11-28 18:58"
+    },
+    {
+      "id": "short_20261128-205027",
+      "format": "short",
+      "template": "roast",
+      "topic": "Types of fruits at the gym",
+      "title": "Watermelon and Orange roast each other at the gym 🍉🍊",
+      "date": "2026-11-28 20:52"
     }
   ],
   "bank_used": []
