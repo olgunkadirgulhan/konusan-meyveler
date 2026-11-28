@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261021-175212",
-      "format": "short",
-      "template": "pov",
-      "topic": "a haunted house",
-      "title": "Banana and Avocado Lose It in a Haunted House 😭👻",
-      "date": "2026-10-21 17:54"
-    },
-    {
       "id": "short_20261021-205004",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "organic vs regular price tag",
       "title": "Avocado Faked His Organic Sticker on a Dating Show 🥑🏷️",
       "date": "2026-11-28 17:55"
+    },
+    {
+      "id": "short_20261128-184937",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "road trip",
+      "title": "Watermelon Got Sued for Ruining the Road Trip 🍉⚖️",
+      "date": "2026-11-28 18:58"
     }
   ],
   "bank_used": []
