@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-182758",
-      "format": "short",
-      "template": "roast",
-      "topic": "smoothie bowl influencers",
-      "title": "Strawberry and Avocado roast smoothie bowl influencers 🍓🥑",
-      "date": "2026-10-22 18:29"
-    },
-    {
       "id": "short_20261022-204805",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "Types of fruits at a sleepover",
       "title": "Banana had a mid-life crisis at the sleepover 🍌😱",
       "date": "2026-11-29 14:00"
+    },
+    {
+      "id": "short_20261129-180149",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "the HOA meeting",
+      "title": "Avocado fined Strawberry until the human woke up 🥑🍓",
+      "date": "2026-11-29 18:11"
     }
   ],
   "bank_used": []
