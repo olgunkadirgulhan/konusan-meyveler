@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261020-094837",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Meyvelerin ortak sınav stresi",
-      "title": "Sınav Stresi Yaşayan Meyvelerin Maske Dramı! 🍌🥑",
-      "date": "2026-10-20 10:06"
-    },
-    {
       "id": "short_20261020-144859",
       "format": "short",
       "template": "pazar_tezgahi",
@@ -959,6 +951,14 @@
       "topic": "dedikodu",
       "title": "WhatsApp grubunda büyük kavga! 🍋📱",
       "date": "2026-11-28 17:09"
+    },
+    {
+      "id": "short_20261129-094811",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "kış meyvesi olmak",
+      "title": "Buzdolabına Giren Muzun Kış Paniği! 🍌❄️",
+      "date": "2026-11-29 09:50"
     }
   ],
   "bank_used": [
