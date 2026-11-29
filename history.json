@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261020-144859",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "Meyvelerin ev yapımı yoğurda girmeme çabası",
-      "title": "Yoğurt Kasesinden Kaçış Planı: Kariyerim Lekelenemez! 🍓🍋",
-      "date": "2026-10-20 14:52"
-    },
-    {
       "id": "short_20261020-175305",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "kış meyvesi olmak",
       "title": "Buzdolabına Giren Muzun Kış Paniği! 🍌❄️",
       "date": "2026-11-29 09:50"
+    },
+    {
+      "id": "short_20261129-140220",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "Tart hamuruna kurulmak için yarışan meyveler",
+      "title": "Tartın yıldızı kim olacak? Sonu şaşırttı 🥧🍓",
+      "date": "2026-11-29 14:07"
     }
   ],
   "bank_used": [
