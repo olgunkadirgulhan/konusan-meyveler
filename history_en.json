@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-204805",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "carving a pumpkin",
-      "title": "Lemon Sues Banana Over Pumpkin Carving Crime 🍋🍌",
-      "date": "2026-10-22 20:53"
-    },
-    {
       "id": "short_20261023-134813",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "the HOA meeting",
       "title": "Avocado fined Strawberry until the human woke up 🥑🍓",
       "date": "2026-11-29 18:11"
+    },
+    {
+      "id": "short_20261129-204904",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "pumpkin spice season",
+      "title": "Strawberry got HUMBLED in fruit court 🍓⚖️",
+      "date": "2026-11-29 21:04"
     }
   ],
   "bank_used": []
