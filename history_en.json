@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-134831",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "New Year resolutions",
-      "title": "Grocery Fruits Fight to Win New Year Resolutions 🥑😭",
-      "date": "2026-10-22 13:54"
-    },
-    {
       "id": "short_20261022-182758",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "Types of fruits at the gym",
       "title": "Watermelon and Orange roast each other at the gym 🍉🍊",
       "date": "2026-11-28 20:52"
+    },
+    {
+      "id": "short_20261129-135236",
+      "format": "short",
+      "template": "pov",
+      "topic": "Types of fruits at a sleepover",
+      "title": "Banana had a mid-life crisis at the sleepover 🍌😱",
+      "date": "2026-11-29 14:00"
     }
   ],
   "bank_used": []
