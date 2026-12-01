@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261024-174931",
-      "format": "long",
-      "template": "fruit_villa",
-      "topic": "the HOA meeting",
-      "title": "The Fruit Villa HOA Meeting Goes Totally South 🥑🔥",
-      "date": "2026-10-24 18:00"
-    },
-    {
       "id": "short_20261024-184814",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "the weather app lying",
       "title": "Strawberry found out she’s not a berry and lost it 🍓😭",
       "date": "2026-12-01 13:55"
+    },
+    {
+      "id": "short_20261201-184831",
+      "format": "short",
+      "template": "expiration_date",
+      "topic": "working from home",
+      "title": "Banana had a WFH breakdown over a brown spot 🍌💻",
+      "date": "2026-12-01 18:52"
     }
   ],
   "bank_used": []
