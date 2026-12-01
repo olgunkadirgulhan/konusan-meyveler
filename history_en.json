@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261024-134958",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Types of people at the gym",
-      "title": "Watermelon sued for being a gym-bro aesthetic menace 🍉💪",
-      "date": "2026-10-24 13:58"
-    },
-    {
       "id": "long_20261024-174931",
       "format": "long",
       "template": "fruit_villa",
@@ -959,6 +951,14 @@
       "topic": "roommate rules",
       "title": "Avocado's strict roommate rules backfired 🥑🍞",
       "date": "2026-11-30 20:56"
+    },
+    {
+      "id": "short_20261201-134840",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "the weather app lying",
+      "title": "Strawberry found out she’s not a berry and lost it 🍓😭",
+      "date": "2026-12-01 13:55"
     }
   ],
   "bank_used": []
