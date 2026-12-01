@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-150423",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "tatil (plaj)",
-      "title": "Karpuz plajda rezil oldu! Meyve Mahkemesi 🍉⚖️",
-      "date": "2026-10-22 15:08"
-    },
-    {
       "id": "short_20261022-182200",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "yaz geldi",
       "title": "Pazarda meyve savaşı! Sonunda kimi seçti? 🍋🍉",
       "date": "2026-12-01 09:57"
+    },
+    {
+      "id": "short_20261201-144849",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "sınav stresi",
+      "title": "Domates meyve mi sebze mi? Kimlik krizi çıktı! 🍅🤔",
+      "date": "2026-12-01 14:51"
     }
   ],
   "bank_used": [
