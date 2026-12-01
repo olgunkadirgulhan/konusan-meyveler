@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-095119",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "kargo iadesi",
-      "title": "E-Ticaret İadesi Alan Avokado'nun 1 Yıldız Dramı! 🥑📦",
-      "date": "2026-10-22 10:11"
-    },
-    {
       "id": "short_20261022-150423",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "Pastanın en üst katına çıkma kavgası",
       "title": "Pastanın Zirvesi Kavgası! Limon Kararı Verdi 🍋🍓",
       "date": "2026-11-30 18:02"
+    },
+    {
+      "id": "short_20261201-094835",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "yaz geldi",
+      "title": "Pazarda meyve savaşı! Sonunda kimi seçti? 🍋🍉",
+      "date": "2026-12-01 09:57"
     }
   ],
   "bank_used": [
