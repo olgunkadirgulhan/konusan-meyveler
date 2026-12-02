@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-134815",
-      "format": "short",
-      "template": "roast",
-      "topic": "the scary movie night",
-      "title": "Strawberry and Chili Pepper roast each other at film night 🍓🌶️",
-      "date": "2026-10-25 13:52"
-    },
-    {
       "id": "short_20261025-174841",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "tax season",
       "title": "Avocado tried to claim his pit as a dependent 🥑💸",
       "date": "2026-12-02 13:56"
+    },
+    {
+      "id": "short_20261202-175311",
+      "format": "short",
+      "template": "pov",
+      "topic": "the big game party",
+      "title": "Orange found out Chili Pepper has more Vitamin C 🏈🌶️",
+      "date": "2026-12-02 17:55"
     }
   ],
   "bank_used": []
