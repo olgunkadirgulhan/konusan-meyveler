@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-174841",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "tipping screens",
-      "title": "Avocado tries to guilt trip everyone with a tipping screen 🥑💸",
-      "date": "2026-10-25 17:59"
-    },
-    {
       "id": "short_20261025-204807",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "the big game party",
       "title": "Orange found out Chili Pepper has more Vitamin C 🏈🌶️",
       "date": "2026-12-02 17:55"
+    },
+    {
+      "id": "short_20261202-204850",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "opening a spicy chip bag loudly",
+      "title": "Chili Pepper sues Lemon over a chip bag lawsuit 🌶️🍋",
+      "date": "2026-12-02 20:54"
     }
   ],
   "bank_used": []
