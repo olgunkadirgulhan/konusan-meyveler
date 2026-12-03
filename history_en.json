@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-134816",
-      "format": "short",
-      "template": "expiration_date",
-      "topic": "performance review",
-      "title": "Banana's first brown spot causes a total office meltdown 🍌😭",
-      "date": "2026-10-26 13:55"
-    },
-    {
       "id": "short_20261026-175624",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "When your hidden accent slips out",
       "title": "Avocado panicked over a brown spot and lost his accent 🥑😱",
       "date": "2026-12-03 13:51"
+    },
+    {
+      "id": "short_20261203-175705",
+      "format": "short",
+      "template": "confessional",
+      "topic": "performance review",
+      "title": "Avocado tried to give performance reviews and cried 🥑🧅",
+      "date": "2026-12-03 17:59"
     }
   ],
   "bank_used": []
