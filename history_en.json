@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-175624",
-      "format": "short",
-      "template": "pov",
-      "topic": "the neighbor's Halloween decorations",
-      "title": "Lemon and Strawberry judge neighbor's Halloween decor 🎃",
-      "date": "2026-10-26 17:59"
-    },
-    {
       "id": "short_20261026-204844",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "performance review",
       "title": "Avocado tried to give performance reviews and cried 🥑🧅",
       "date": "2026-12-03 17:59"
+    },
+    {
+      "id": "short_20261203-204817",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "picnic in the park",
+      "title": "Chili Pepper sues Cucumber over the picnic ice pack 🌶️🥒",
+      "date": "2026-12-03 21:00"
     }
   ],
   "bank_used": []
