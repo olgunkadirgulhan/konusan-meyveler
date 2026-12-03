@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261024-094816",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "Aniden bastıran yağmurda balkonda kalma telaşı",
-      "title": "Balkonda Unutulan Havalı Avokado'nun Yağmur Dramı! 🥑🌧️",
-      "date": "2026-10-24 09:57"
-    },
-    {
       "id": "short_20261024-150327",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "su oranı yarışması",
       "title": "Pazarda Su Oranı Yarışması! Müşteri Kimi Seçti? 🍉😭",
       "date": "2026-12-02 17:51"
+    },
+    {
+      "id": "short_20261203-094836",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "ilk buluşma",
+      "title": "Sosyetik Avokadonun İlk Buluşma Fiyaskosu! 🥑🍋",
+      "date": "2026-12-03 09:58"
     }
   ],
   "bank_used": [
