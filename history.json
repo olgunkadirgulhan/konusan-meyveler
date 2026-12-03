@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261024-163602",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "ev arkadaşı",
-      "title": "Ev arkadaşı temizliğe karar verince mutfakta panik! 🗑️😱",
-      "date": "2026-10-24 16:42"
-    },
-    {
       "id": "short_20261025-094848",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "meyve mi sebze mi",
       "title": "Avokado Brunch Kavgası! Sonu Şaşırttı 🥑🍳",
       "date": "2026-12-03 14:52"
+    },
+    {
+      "id": "short_20261203-174904",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "kahvaltı sofrası",
+      "title": "Pahalı avokadonun olgunlaşma çilesi! 🥑🍳",
+      "date": "2026-12-03 17:55"
     }
   ],
   "bank_used": [
