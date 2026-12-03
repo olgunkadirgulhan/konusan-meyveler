@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261024-150327",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "kış meyvesi olmak",
-      "title": "Buzdolabında maaş günü krizi! Kim yeniyor? 🥑🍊",
-      "date": "2026-10-24 15:14"
-    },
-    {
       "id": "short_20261024-163602",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "ilk buluşma",
       "title": "Sosyetik Avokadonun İlk Buluşma Fiyaskosu! 🥑🍋",
       "date": "2026-12-03 09:58"
+    },
+    {
+      "id": "short_20261203-144832",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "meyve mi sebze mi",
+      "title": "Avokado Brunch Kavgası! Sonu Şaşırttı 🥑🍳",
+      "date": "2026-12-03 14:52"
     }
   ],
   "bank_used": [
