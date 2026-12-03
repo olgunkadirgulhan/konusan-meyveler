@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-204807",
-      "format": "short",
-      "template": "confessional",
-      "topic": "roommate rules",
-      "title": "Roommate Drama in the Fruit Bowl Hits Peak Chaos 🍋🍌",
-      "date": "2026-10-25 20:51"
-    },
-    {
       "id": "short_20261026-134816",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "opening a spicy chip bag loudly",
       "title": "Chili Pepper sues Lemon over a chip bag lawsuit 🌶️🍋",
       "date": "2026-12-02 20:54"
+    },
+    {
+      "id": "short_20261203-134914",
+      "format": "short",
+      "template": "expiration_date",
+      "topic": "When your hidden accent slips out",
+      "title": "Avocado panicked over a brown spot and lost his accent 🥑😱",
+      "date": "2026-12-03 13:51"
     }
   ],
   "bank_used": []
