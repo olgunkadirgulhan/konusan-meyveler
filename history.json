@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-094848",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "Meyve kurutma makinesinde bronzlaşma telaşı",
-      "title": "Meyve kurutucuda solaryum davası! Mahkemede kriz çıktı ☀️⚖️",
-      "date": "2026-10-25 10:19"
-    },
-    {
       "id": "short_20261025-144815",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "kahvaltı sofrası",
       "title": "Pahalı avokadonun olgunlaşma çilesi! 🥑🍳",
       "date": "2026-12-03 17:55"
+    },
+    {
+      "id": "short_20261204-094833",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "turşu tehlikesi",
+      "title": "Buzdolabında Turşu Paniği! Kim Kavanoza Gidecek? 🥒😱",
+      "date": "2026-12-04 09:54"
     }
   ],
   "bank_used": [
