@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261027-135321",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Drama during a competitive card game",
-      "title": "Orange sues Chili Pepper for being too spicy at Uno 🌶️🍊",
-      "date": "2026-10-27 14:02"
-    },
-    {
       "id": "short_20261027-175453",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "Monday morning meeting",
       "title": "Pineapple found out he's a group chat in a meeting 🍍💻",
       "date": "2026-12-04 13:53"
+    },
+    {
+      "id": "short_20261204-174836",
+      "format": "short",
+      "template": "recipe_crisis",
+      "topic": "keto diet",
+      "title": "Avocado Panicked Over a Keto Recipe 🥑",
+      "date": "2026-12-04 17:54"
     }
   ],
   "bank_used": []
