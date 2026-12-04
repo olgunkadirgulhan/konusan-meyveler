@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-204844",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "Types of fruits on Christmas morning",
-      "title": "Fruits fight to get picked on Christmas morning 🎄🧅",
-      "date": "2026-10-26 20:53"
-    },
-    {
       "id": "short_20261027-135321",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "picnic in the park",
       "title": "Chili Pepper sues Cucumber over the picnic ice pack 🌶️🥒",
       "date": "2026-12-03 21:00"
+    },
+    {
+      "id": "short_20261204-134930",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "Monday morning meeting",
+      "title": "Pineapple found out he's a group chat in a meeting 🍍💻",
+      "date": "2026-12-04 13:53"
     }
   ],
   "bank_used": []
