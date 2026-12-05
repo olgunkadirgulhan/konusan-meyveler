@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-174808",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "diyetisyen randevusu",
-      "title": "Diyetisyen listesi mutfağı karıştı! 🥗😱",
-      "date": "2026-10-26 17:55"
-    },
-    {
       "id": "short_20261027-095846",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "Meyve salatası kasesine girme paniği",
       "title": "Meyve Salatası Diye Geldiler, Çoban Salatasına Sos Oldular! 🍍🥗",
       "date": "2026-12-05 14:59"
+    },
+    {
+      "id": "short_20261205-164840",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "spor salonu",
+      "title": "Buzdolabında Spor Kampı! Portakal İle Muz Kavgası 🍊🍌",
+      "date": "2026-12-05 16:52"
     }
   ],
   "bank_used": [
