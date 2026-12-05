@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-144813",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "yeni yıl kararları",
-      "title": "Yeni Yıl Kararları Pazar Tezgâhını Karıştırdı! 🍊🥑",
-      "date": "2026-10-26 14:57"
-    },
-    {
       "id": "short_20261026-174808",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "patronla toplantı",
       "title": "Patronla Zam Toplantısı Menüsü Şoku! 🥑🍋",
       "date": "2026-12-05 09:52"
+    },
+    {
+      "id": "short_20261205-144914",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "Meyve salatası kasesine girme paniği",
+      "title": "Meyve Salatası Diye Geldiler, Çoban Salatasına Sos Oldular! 🍍🥗",
+      "date": "2026-12-05 14:59"
     }
   ],
   "bank_used": [
