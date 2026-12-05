@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-134824",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Meeting the parents for the first time",
-      "title": "Avocado sues Strawberry over meeting her parents 🥑⚖️",
-      "date": "2026-10-28 13:54"
-    },
-    {
       "id": "short_20261028-175026",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "road trip",
       "title": "Watermelon planned a road trip and Avocado paid for it 🍉🥑",
       "date": "2026-12-05 13:53"
+    },
+    {
+      "id": "long_20261205-174831",
+      "format": "long",
+      "template": "fruit_villa",
+      "topic": "the self-checkout machine",
+      "title": "Fruit Villa Contestants Face The Self-Checkout Kiosk 🥑🚨",
+      "date": "2026-12-05 17:56"
     }
   ],
   "bank_used": []
