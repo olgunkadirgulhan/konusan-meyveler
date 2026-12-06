@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261027-150409",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "Pasta süslemek için meyvelerin yarışı",
-      "title": "Pastaya girmek için meyve kavgası! 🍓🍅",
-      "date": "2026-10-27 15:08"
-    },
-    {
       "id": "short_20261027-174837",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "ev arkadaşı",
       "title": "Muzla Aynı Evde Yaşanır mı? Ev Arkadaşı Krizi! 🍌🥑",
       "date": "2026-12-06 09:58"
+    },
+    {
+      "id": "short_20261206-141411",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "ofiste öğle yemeği",
+      "title": "Ofiste Avokado Krizi! Mahkemelik Oldular 🥑⚖️",
+      "date": "2026-12-06 14:25"
     }
   ],
   "bank_used": [
