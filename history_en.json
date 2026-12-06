@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261029-134819",
-      "format": "short",
-      "template": "roast",
-      "topic": "first date",
-      "title": "Strawberry and Avocado Have the Worst First Date Ever 🍓🥑",
-      "date": "2026-10-29 13:55"
-    },
-    {
       "id": "short_20261029-174829",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "a wedding toast",
       "title": "Onion Got Sued for Ruining a Bougie Wedding Toast 🧅⚖️",
       "date": "2026-12-05 20:52"
+    },
+    {
+      "id": "short_20261206-134842",
+      "format": "short",
+      "template": "recipe_crisis",
+      "topic": "Types of fruits at the gym",
+      "title": "Watermelon and Banana found out the 'gym plan' was a recipe 🍉🍌",
+      "date": "2026-12-06 14:12"
     }
   ],
   "bank_used": []
