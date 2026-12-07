@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-175911",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "Meyvelerin komik cadılar bayramı kostümleri",
-      "title": "Domatesin meyve olduğunu iddia ettiği Cadılar Bayramı! 🍅🎃",
-      "date": "2026-10-28 18:04"
-    },
-    {
       "id": "short_20261029-094819",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "buzdolabında gece",
       "title": "Gece Buzdolabı Baskını! Dev El Kimi Kaptı? 🥑🍌",
       "date": "2026-12-07 14:51"
+    },
+    {
+      "id": "short_20261207-175014",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "Meyveli kek hamuruna düşme korkusu",
+      "title": "Çileğin kek hamuruyla imtihanı! Sonu kötü bitti 🍓🍰",
+      "date": "2026-12-07 18:02"
     }
   ],
   "bank_used": [
