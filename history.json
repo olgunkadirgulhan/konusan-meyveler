@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-144901",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "smoothie",
-      "title": "Muzun Smoothie İsyanı Şok Sonla Bitti! 🍌🥤",
-      "date": "2026-10-28 14:55"
-    },
-    {
       "id": "short_20261028-175911",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "egzotik meyve kıskançlığı",
       "title": "Mutfakta Egzotik Meyve Paniği! Sonu Kellik Kürü Çıktı 🍍🥑",
       "date": "2026-12-07 09:58"
+    },
+    {
+      "id": "short_20261207-144835",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "buzdolabında gece",
+      "title": "Gece Buzdolabı Baskını! Dev El Kimi Kaptı? 🥑🍌",
+      "date": "2026-12-07 14:51"
     }
   ],
   "bank_used": [
