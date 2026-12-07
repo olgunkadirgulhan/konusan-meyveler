@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-204807",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "brunch with the girls",
-      "title": "Avocado and Strawberry fight over who is the brunch main character 🥑🍓",
-      "date": "2026-10-30 20:54"
-    },
-    {
       "id": "short_20261031-134829",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "the neighbor who borrows things",
       "title": "Banana stole Strawberry's ring light and exposed a fruit secret 🍓🍌",
       "date": "2026-12-07 18:10"
+    },
+    {
+      "id": "short_20261207-204841",
+      "format": "short",
+      "template": "roast",
+      "topic": "Seeing your crush in public",
+      "title": "Strawberry and Avocado battle in public over a crush 🍓🥑",
+      "date": "2026-12-07 20:50"
     }
   ],
   "bank_used": []
