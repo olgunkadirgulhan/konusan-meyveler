@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-175639",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "New Year resolutions",
-      "title": "Watermelon sues Avocado over New Year's gym goals 🍉⚖️",
-      "date": "2026-10-30 18:04"
-    },
-    {
       "id": "short_20261030-204807",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "Fourth of July barbecue",
       "title": "Watermelon and Onion battle for BBQ main character energy 🍉🧅",
       "date": "2026-12-07 13:55"
+    },
+    {
+      "id": "short_20261207-180648",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "the neighbor who borrows things",
+      "title": "Banana stole Strawberry's ring light and exposed a fruit secret 🍓🍌",
+      "date": "2026-12-07 18:10"
     }
   ],
   "bank_used": []
