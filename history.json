@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-095125",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Öğrenci meyvelerin 15 tatil hesabı",
-      "title": "Meyvelerin ayakkabı boyası olma dramı! 🍌👞",
-      "date": "2026-10-28 10:19"
-    },
-    {
       "id": "short_20261028-144901",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "reçel olmak",
       "title": "Domates Reçel Olursa Ne Olur? Kireç Şoku! 🍅🍋",
       "date": "2026-12-06 17:52"
+    },
+    {
+      "id": "short_20261207-094821",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "egzotik meyve kıskançlığı",
+      "title": "Mutfakta Egzotik Meyve Paniği! Sonu Kellik Kürü Çıktı 🍍🥑",
+      "date": "2026-12-07 09:58"
     }
   ],
   "bank_used": [
