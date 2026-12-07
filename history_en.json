@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-135247",
-      "format": "short",
-      "template": "roast",
-      "topic": "When your secret accent slips out",
-      "title": "Avocado's Posh Accent Is Actually A Total Lie 🥑😱",
-      "date": "2026-10-30 14:15"
-    },
-    {
       "id": "short_20261030-175639",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "working from home",
       "title": "Onion Won the Work From Home Shopper Battle 🧅💻",
       "date": "2026-12-06 20:59"
+    },
+    {
+      "id": "short_20261207-134902",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "Fourth of July barbecue",
+      "title": "Watermelon and Onion battle for BBQ main character energy 🍉🧅",
+      "date": "2026-12-07 13:55"
     }
   ],
   "bank_used": []
