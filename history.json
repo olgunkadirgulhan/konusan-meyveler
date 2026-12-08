@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261029-175717",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "aile grup sohbeti",
-      "title": "Aile WhatsApp grubunda hayatta kalma rehberi! 🍉🍋📱",
-      "date": "2026-10-29 18:02"
-    },
-    {
       "id": "short_20261030-095022",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "Akşam yemeği olmaktan son anda kaçış",
       "title": "Mutfakta Kaçış Kavgası! Domates ve Muz Mahkemede 🍅🍌",
       "date": "2026-12-08 14:53"
+    },
+    {
+      "id": "short_20261208-175629",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "kış meyvesi olmak",
+      "title": "Buzdolabında kış mesaisi! Acı biberin meyve şoku 🍊🌶️",
+      "date": "2026-12-08 18:09"
     }
   ],
   "bank_used": [
