@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-184915",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "airport security",
-      "title": "Tomato got detained by TSA for being a liquid 🍅✈️",
-      "date": "2026-10-31 18:56"
-    },
-    {
       "id": "short_20261031-204814",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "the dentist appointment",
       "title": "Chili Pepper wins the post-dentist grocery battle 🌶️",
       "date": "2026-12-08 17:55"
+    },
+    {
+      "id": "short_20261208-204857",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "Black Friday shopping",
+      "title": "Strawberry's Black Friday Meltdown over Being Sold in a Bundle 🍓🛍️",
+      "date": "2026-12-08 20:50"
     }
   ],
   "bank_used": []
