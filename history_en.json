@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-134829",
-      "format": "short",
-      "template": "pov",
-      "topic": "Halloween costume party",
-      "title": "When Your Lazy Halloween Costume Is Way Too Realistic 🎃🍋",
-      "date": "2026-10-31 13:53"
-    },
-    {
       "id": "long_20261031-174433",
       "format": "long",
       "template": "fruit_court",
@@ -959,6 +951,14 @@
       "topic": "Seeing your crush in public",
       "title": "Strawberry and Avocado battle in public over a crush 🍓🥑",
       "date": "2026-12-07 20:50"
+    },
+    {
+      "id": "short_20261208-134848",
+      "format": "short",
+      "template": "pov",
+      "topic": "types of friends at a sleepover",
+      "title": "Banana Has a 3 AM Ripening Breakdown at the Sleepover 🍌😭",
+      "date": "2026-12-08 13:53"
     }
   ],
   "bank_used": []
