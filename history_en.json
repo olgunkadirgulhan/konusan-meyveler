@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261031-174433",
-      "format": "long",
-      "template": "fruit_court",
-      "topic": "Black Friday shopping",
-      "title": "Watermelon Sues Chili Pepper Over a Black Friday 4K TV 🍉⚖️",
-      "date": "2026-10-31 17:54"
-    },
-    {
       "id": "short_20261031-184915",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "types of friends at a sleepover",
       "title": "Banana Has a 3 AM Ripening Breakdown at the Sleepover 🍌😭",
       "date": "2026-12-08 13:53"
+    },
+    {
+      "id": "short_20261208-175005",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "the dentist appointment",
+      "title": "Chili Pepper wins the post-dentist grocery battle 🌶️",
+      "date": "2026-12-08 17:55"
     }
   ],
   "bank_used": []
