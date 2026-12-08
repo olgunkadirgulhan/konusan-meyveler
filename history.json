@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261029-144806",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "su oranı yarışması",
-      "title": "Pazarda Su Oranı Yarışması Ters Köşeyle Bitti! 🍉🥒",
-      "date": "2026-10-29 14:58"
-    },
-    {
       "id": "short_20261029-175717",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "sınav stresi",
       "title": "Sınav stresi meyveleri bitirdi! Muzun şok gerçeği 🍌🍊🤯",
       "date": "2026-12-08 10:08"
+    },
+    {
+      "id": "short_20261208-145050",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "Akşam yemeği olmaktan son anda kaçış",
+      "title": "Mutfakta Kaçış Kavgası! Domates ve Muz Mahkemede 🍅🍌",
+      "date": "2026-12-08 14:53"
     }
   ],
   "bank_used": [
