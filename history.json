@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-174828",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "ilk buluşma",
-      "title": "İlk Buluşmada Çileğin Büyük Kimlik Krizi! 🍓🥑",
-      "date": "2026-10-30 17:52"
-    },
-    {
       "id": "short_20261031-094806",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "Taze ekmekle tanışan meyvelerin şaşkınlığı",
       "title": "Sıcak ekmek gelince buzdolabında lüks kavgası çıktı! 🍞🥑",
       "date": "2026-12-09 15:03"
+    },
+    {
+      "id": "short_20261209-175453",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "ağaçtan düşmek",
+      "title": "Tarif Krizi! Ağaçtan Düşen Meyvelerin Spa Sürprizi 🥑🍋",
+      "date": "2026-12-09 17:58"
     }
   ],
   "bank_used": [
