@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-095022",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Meyvelerin zorlu sınav haftası hazırlığı",
-      "title": "Sınav haftası tarifi mutfağı karıştırdı! 🍌🥑",
-      "date": "2026-10-30 09:56"
-    },
-    {
       "id": "short_20261030-144821",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "kış meyvesi olmak",
       "title": "Buzdolabında kış mesaisi! Acı biberin meyve şoku 🍊🌶️",
       "date": "2026-12-08 18:09"
+    },
+    {
+      "id": "short_20261209-094835",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "diyet yapan insan",
+      "title": "Gece Diyetini Bozanın İtirafı! Salatalık İsyan Etti 🥒🍕",
+      "date": "2026-12-09 09:54"
     }
   ],
   "bank_used": [
