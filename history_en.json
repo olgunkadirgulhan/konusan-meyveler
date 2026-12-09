@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-204814",
-      "format": "short",
-      "template": "confessional",
-      "topic": "a haunted house",
-      "title": "Banana has a total meltdown in a haunted pantry 🍌👻",
-      "date": "2026-10-31 20:53"
-    },
-    {
       "id": "short_20261101-134805",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "Black Friday shopping",
       "title": "Strawberry's Black Friday Meltdown over Being Sold in a Bundle 🍓🛍️",
       "date": "2026-12-08 20:50"
+    },
+    {
+      "id": "short_20261209-134825",
+      "format": "short",
+      "template": "confessional",
+      "topic": "first date",
+      "title": "Avocado's Terrible First Date With Strawberry 🥑🍓",
+      "date": "2026-12-09 13:55"
     }
   ],
   "bank_used": []
