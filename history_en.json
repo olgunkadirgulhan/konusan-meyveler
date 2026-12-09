@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261101-174805",
-      "format": "short",
-      "template": "expiration_date",
-      "topic": "the office potluck",
-      "title": "Banana panics over his first brown spot at the potluck 🍌🏢",
-      "date": "2026-11-01 17:49"
-    },
-    {
       "id": "short_20261101-204825",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "picnic in the park",
       "title": "Banana's Picnic Aging Crisis Gets Canceled 🍌🧺",
       "date": "2026-12-09 17:53"
+    },
+    {
+      "id": "short_20261209-204905",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "New Year resolutions",
+      "title": "Grocery store fruits battle for New Year resolution shoppers 🥑🍓",
+      "date": "2026-12-09 20:50"
     }
   ],
   "bank_used": []
