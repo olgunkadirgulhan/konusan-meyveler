@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261101-204825",
-      "format": "short",
-      "template": "roast",
-      "topic": "the dentist appointment",
-      "title": "Lemon and Strawberry fight over their awful dentist appointments 🦷🍓",
-      "date": "2026-11-01 20:57"
-    },
-    {
       "id": "short_20261102-134808",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "New Year resolutions",
       "title": "Grocery store fruits battle for New Year resolution shoppers 🥑🍓",
       "date": "2026-12-09 20:50"
+    },
+    {
+      "id": "short_20261210-134828",
+      "format": "short",
+      "template": "pov",
+      "topic": "the big game party",
+      "title": "Orange and Chili Pepper ruined the big game party 🏈🌶️",
+      "date": "2026-12-10 13:51"
     }
   ],
   "bank_used": []
