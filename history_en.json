@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-175854",
-      "format": "short",
-      "template": "pov",
-      "topic": "smoothie bowl influencers",
-      "title": "Banana gatekeeps being a berry from a dramatic Strawberry 🍓🍌",
-      "date": "2026-11-02 18:02"
-    },
-    {
       "id": "short_20261102-204815",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "Rushing to class when you're late",
       "title": "Banana sprinted to class during an aging crisis 🍌🏃",
       "date": "2026-12-10 17:59"
+    },
+    {
+      "id": "short_20261210-204852",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "farmers market",
+      "title": "Strawberry got exposed at the farmers market 🍓😭",
+      "date": "2026-12-10 20:51"
     }
   ],
   "bank_used": []
