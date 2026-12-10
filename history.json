@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-164825",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "pahalı olmak",
-      "title": "Avokado'nun brunch havası mutfağı karıştırdı 🥑💸",
-      "date": "2026-10-31 16:50"
-    },
-    {
       "id": "short_20261101-095009",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "patronla toplantı",
       "title": "Patronla Toplantı Mahkemede Bitti! ⚖️🥑",
       "date": "2026-12-10 14:51"
+    },
+    {
+      "id": "short_20261210-180205",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "iş görüşmesi",
+      "title": "Pazarda İş Görüşmesi! Kim İşe Alınacak? 🍋🥑🌶️",
+      "date": "2026-12-10 18:05"
     }
   ],
   "bank_used": [
