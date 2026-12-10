@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-143309",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "bayram ziyareti",
-      "title": "Bayram Ziyaretinde Sosyete Avokado Mahkemelik Oldu! 🥑⚖️",
-      "date": "2026-10-31 14:39"
-    },
-    {
       "id": "short_20261031-164825",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "Meyvelerin heyecanlı araba yolculuğu macerası",
       "title": "Meyvelerin Çılgın Yolculuğu Pazar Poşetinde Bitti! 🚗💨",
       "date": "2026-12-10 09:51"
+    },
+    {
+      "id": "short_20261210-144917",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "patronla toplantı",
+      "title": "Patronla Toplantı Mahkemede Bitti! ⚖️🥑",
+      "date": "2026-12-10 14:51"
     }
   ],
   "bank_used": [
