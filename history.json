@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-094806",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "dedikodu",
-      "title": "Mutfakta Dedikodu Yaparken Tarif Krizine Giren Meyveler 🥑🍋",
-      "date": "2026-10-31 09:49"
-    },
-    {
       "id": "short_20261031-143309",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "ağaçtan düşmek",
       "title": "Tarif Krizi! Ağaçtan Düşen Meyvelerin Spa Sürprizi 🥑🍋",
       "date": "2026-12-09 17:58"
+    },
+    {
+      "id": "short_20261210-094835",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "Meyvelerin heyecanlı araba yolculuğu macerası",
+      "title": "Meyvelerin Çılgın Yolculuğu Pazar Poşetinde Bitti! 🚗💨",
+      "date": "2026-12-10 09:51"
     }
   ],
   "bank_used": [
