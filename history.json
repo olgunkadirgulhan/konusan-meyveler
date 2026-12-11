@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261101-095009",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "Meyvelerin meyve kurutma makinesi paniği",
-      "title": "Kurutma makinesini solaryum sanan meyvelerin dramı 🍓😱",
-      "date": "2026-11-01 10:08"
-    },
-    {
       "id": "short_20261101-144813",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "iş görüşmesi",
       "title": "Pazarda İş Görüşmesi! Kim İşe Alınacak? 🍋🥑🌶️",
       "date": "2026-12-10 18:05"
+    },
+    {
+      "id": "short_20261211-094821",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "kargo iadesi",
+      "title": "Avokado Kargo İadesinde Gerçek Kimliğini Öğrendi! 🥑📦",
+      "date": "2026-12-11 09:50"
     }
   ],
   "bank_used": [
