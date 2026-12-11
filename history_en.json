@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-175938",
-      "format": "short",
-      "template": "pov",
-      "topic": "Different types of fruits at the gym",
-      "title": "Gym bro Watermelon gets a reality check 🍉💪",
-      "date": "2026-11-03 18:01"
-    },
-    {
       "id": "short_20261103-205004",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "gym bros",
       "title": "Watermelon Sues Cucumber Over Gym Bro Hydration Claims 🍉🥒",
       "date": "2026-12-11 17:56"
+    },
+    {
+      "id": "short_20261211-204854",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "When your secret accent slips out",
+      "title": "Avocado's fake British accent got exposed in the fridge 🥑🇬🇧",
+      "date": "2026-12-11 20:55"
     }
   ],
   "bank_used": []
