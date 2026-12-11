@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261101-144813",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "ev arkadaşı",
-      "title": "Ev Arkadaşını Mahkemeye Veren Domates! 🥑⚖️🍅",
-      "date": "2026-11-01 14:52"
-    },
-    {
       "id": "short_20261101-175037",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "kargo iadesi",
       "title": "Avokado Kargo İadesinde Gerçek Kimliğini Öğrendi! 🥑📦",
       "date": "2026-12-11 09:50"
+    },
+    {
+      "id": "short_20261211-144817",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "yeni yıl kararları",
+      "title": "Yeni Yıl Detoksu Limonu Çıldırttı! 🍋😱",
+      "date": "2026-12-11 15:01"
     }
   ],
   "bank_used": [
