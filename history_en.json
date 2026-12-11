@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-204815",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "tipping screens",
-      "title": "Strawberry Sues Watermelon Over The Tipping Screen 🍉⚖️🍓",
-      "date": "2026-11-02 20:54"
-    },
-    {
       "id": "short_20261103-134906",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "farmers market",
       "title": "Strawberry got exposed at the farmers market 🍓😭",
       "date": "2026-12-10 20:51"
+    },
+    {
+      "id": "short_20261211-134834",
+      "format": "short",
+      "template": "confessional",
+      "topic": "smoothie bowl influencers",
+      "title": "Strawberry and Avocado battle over smoothie bowl aesthetic 🍓🥑",
+      "date": "2026-12-11 13:50"
     }
   ],
   "bank_used": []
