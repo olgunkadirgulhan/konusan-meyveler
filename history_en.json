@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-134906",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "job interview",
-      "title": "Limon gets rejected for a corporate influencer job 🍋🍓",
-      "date": "2026-11-03 13:55"
-    },
-    {
       "id": "short_20261103-175938",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "smoothie bowl influencers",
       "title": "Strawberry and Avocado battle over smoothie bowl aesthetic 🍓🥑",
       "date": "2026-12-11 13:50"
+    },
+    {
+      "id": "short_20261211-175458",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "gym bros",
+      "title": "Watermelon Sues Cucumber Over Gym Bro Hydration Claims 🍉🥒",
+      "date": "2026-12-11 17:56"
     }
   ],
   "bank_used": []
