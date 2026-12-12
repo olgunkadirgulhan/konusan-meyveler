@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-205004",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "Meeting her parents for the first time",
-      "title": "Fruits fight on shelf to meet her parents 🥑🧅",
-      "date": "2026-11-03 20:55"
-    },
-    {
       "id": "short_20261104-134911",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "When your secret accent slips out",
       "title": "Avocado's fake British accent got exposed in the fridge 🥑🇬🇧",
       "date": "2026-12-11 20:55"
+    },
+    {
+      "id": "short_20261212-134846",
+      "format": "short",
+      "template": "confessional",
+      "topic": "road trip",
+      "title": "Banana Completely Ruined the Fruit Road Trip 🍌🚗",
+      "date": "2026-12-12 13:54"
     }
   ],
   "bank_used": []
