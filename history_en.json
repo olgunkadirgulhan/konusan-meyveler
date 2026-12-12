@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-134911",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Fruit personalities on Christmas morning",
-      "title": "Avocado sues Watermelon in Fruit Court over Secret Santa 🎄⚖️",
-      "date": "2026-11-04 13:55"
-    },
-    {
       "id": "short_20261104-175341",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "road trip",
       "title": "Banana Completely Ruined the Fruit Road Trip 🍌🚗",
       "date": "2026-12-12 13:54"
+    },
+    {
+      "id": "long_20261212-174819",
+      "format": "long",
+      "template": "fruit_villa",
+      "topic": "organic vs regular price tag",
+      "title": "Avocado Faked His Organic Sticker on Fruit Villa 🥑🏷️",
+      "date": "2026-12-12 17:58"
     }
   ],
   "bank_used": []
