@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-175341",
-      "format": "short",
-      "template": "confessional",
-      "topic": "When your crush likes you back",
-      "title": "When the fruit bowl crush finally texts back 📱🍓",
-      "date": "2026-11-04 17:55"
-    },
-    {
       "id": "short_20261104-204814",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "organic vs regular price tag",
       "title": "Avocado Faked His Organic Sticker on Fruit Villa 🥑🏷️",
       "date": "2026-12-12 17:58"
+    },
+    {
+      "id": "short_20261212-184951",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "Acting normal when you see your crush",
+      "title": "Tomato Sued for Flirting Disaster in Fruit Court 🍅⚖️",
+      "date": "2026-12-12 18:52"
     }
   ],
   "bank_used": []
