@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-144954",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "Meyveli pasta üstünde yer kapma mücadelesi",
-      "title": "Pastanın VIP koltuğu kimin? Meyveler birbirine girdi! 🍓🍰",
-      "date": "2026-11-02 14:52"
-    },
-    {
       "id": "short_20261102-174815",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "kahvaltı sofrası",
       "title": "Pazar Kahvaltısında Menemen Krizi! Sonu Beklenmedik Bitti 🍅🥑",
       "date": "2026-12-12 09:50"
+    },
+    {
+      "id": "short_20261212-144818",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "buzdolabında gece",
+      "title": "Gece 3'te buzdolabında kimlik krizi! 🥑🧅",
+      "date": "2026-12-12 14:52"
     }
   ],
   "bank_used": [
