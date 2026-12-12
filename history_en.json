@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-204814",
-      "format": "short",
-      "template": "expiration_date",
-      "topic": "Opening a bag of snacks in class",
-      "title": "Banana has a mid-life crisis during his final exam 🍌📝",
-      "date": "2026-11-04 20:49"
-    },
-    {
       "id": "short_20261105-134851",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "Acting normal when you see your crush",
       "title": "Tomato Sued for Flirting Disaster in Fruit Court 🍅⚖️",
       "date": "2026-12-12 18:52"
+    },
+    {
+      "id": "short_20261212-204911",
+      "format": "short",
+      "template": "pov",
+      "topic": "Types of friends at a sleepover",
+      "title": "When Your Friends Ruin Your Sleepover 🥒🍓",
+      "date": "2026-12-12 20:53"
     }
   ],
   "bank_used": []
