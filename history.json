@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-144908",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "Meyvelerin popüler internet akımlarını taklit etmesi",
-      "title": "Çileğin influencer kariyeri mutfakta bitti! 🍓🤳",
-      "date": "2026-11-03 14:51"
-    },
-    {
       "id": "short_20261103-175041",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "ev arkadaşı",
       "title": "Buzdolabında Kira Kavgası! Karpuzun Akraba Şoku 🍉🥒",
       "date": "2026-12-13 09:51"
+    },
+    {
+      "id": "short_20261213-144956",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "Meyve salatasında yer kapma yarışı",
+      "title": "Meyve Salatasına Seçilen Şok Meyve! Tezgâh Karıştı 🍓🍅",
+      "date": "2026-12-13 14:53"
     }
   ],
   "bank_used": [
