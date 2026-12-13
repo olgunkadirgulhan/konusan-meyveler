@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-094816",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "Meyvelerin meyveli kek içinde pişme telaşı",
-      "title": "Meyveli kek krizinde mahkeme karıştı! 🧁🍋",
-      "date": "2026-11-03 09:49"
-    },
-    {
       "id": "short_20261103-144908",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "meyve mi sebze mi",
       "title": "Domates Sebze Değil Miymiş? Gerçek Kimliği Olay Çıkardı! 🍅🍓",
       "date": "2026-12-12 16:51"
+    },
+    {
+      "id": "short_20261213-094829",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "ev arkadaşı",
+      "title": "Buzdolabında Kira Kavgası! Karpuzun Akraba Şoku 🍉🥒",
+      "date": "2026-12-13 09:51"
     }
   ],
   "bank_used": [
