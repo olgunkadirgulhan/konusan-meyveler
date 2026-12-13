@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-175041",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "Meyvelerin blender sesini duyunca yaşadığı panik",
-      "title": "Mutfakta blender paniği! Kim gidecek? 😱🍹",
-      "date": "2026-11-03 17:57"
-    },
-    {
       "id": "short_20261104-094852",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "Meyve salatasında yer kapma yarışı",
       "title": "Meyve Salatasına Seçilen Şok Meyve! Tezgâh Karıştı 🍓🍅",
       "date": "2026-12-13 14:53"
+    },
+    {
+      "id": "short_20261213-175501",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "meyve salatası seçmeleri",
+      "title": "Meyve Salatası Cast Ajansı Karıştı! Domatesin İntikamı 🍅🍌",
+      "date": "2026-12-13 17:59"
     }
   ],
   "bank_used": [
