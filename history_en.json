@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-134851",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "roommate rules",
-      "title": "Tomato sues Banana for \"Attempted Murder\" in Fruit Court ⚖️🍅",
-      "date": "2026-11-05 13:58"
-    },
-    {
       "id": "short_20261105-180136",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "Types of friends at a sleepover",
       "title": "When Your Friends Ruin Your Sleepover 🥒🍓",
       "date": "2026-12-12 20:53"
+    },
+    {
+      "id": "short_20261213-134853",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "group chat drama",
+      "title": "Fridge Group Chat Drama Gets Lemon Snatched 🍋📱",
+      "date": "2026-12-13 13:52"
     }
   ],
   "bank_used": []
