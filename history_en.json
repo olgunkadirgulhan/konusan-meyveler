@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-204138",
-      "format": "short",
-      "template": "pov",
-      "topic": "group chat drama",
-      "title": "The fruit bowl group chat is absolutely unhinged 💀🍓",
-      "date": "2026-11-05 20:44"
-    },
-    {
       "id": "short_20261106-134831",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "Fourth of July barbecue",
       "title": "Watermelon Got Benched on Fourth of July 🍉🎆",
       "date": "2026-12-13 17:53"
+    },
+    {
+      "id": "short_20261213-204830",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "Types of people on Halloween",
+      "title": "Strawberry's Halloween costume got ruined by science 🍓👻",
+      "date": "2026-12-13 20:50"
     }
   ],
   "bank_used": []
