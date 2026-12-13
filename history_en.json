@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-180136",
-      "format": "short",
-      "template": "roast",
-      "topic": "When your secret accent slips out",
-      "title": "Pineapple and Avocado's real accents accidentally slip out 🍍🥑",
-      "date": "2026-11-05 18:04"
-    },
-    {
       "id": "short_20261105-204138",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "group chat drama",
       "title": "Fridge Group Chat Drama Gets Lemon Snatched 🍋📱",
       "date": "2026-12-13 13:52"
+    },
+    {
+      "id": "short_20261213-174848",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "Fourth of July barbecue",
+      "title": "Watermelon Got Benched on Fourth of July 🍉🎆",
+      "date": "2026-12-13 17:53"
     }
   ],
   "bank_used": []
