@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-134831",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "Fourth of July barbecue",
-      "title": "Onion scammed his way onto the Fourth of July grill 🎆🧅",
-      "date": "2026-11-06 13:54"
-    },
-    {
       "id": "short_20261106-175522",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "Types of people on Halloween",
       "title": "Strawberry's Halloween costume got ruined by science 🍓👻",
       "date": "2026-12-13 20:50"
+    },
+    {
+      "id": "short_20261214-135356",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "Types of friends after high school",
+      "title": "Avocado Flexed His High School Glow Up in the Fridge 🥑🥪",
+      "date": "2026-12-14 14:01"
     }
   ],
   "bank_used": []
