@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-204809",
-      "format": "short",
-      "template": "pov",
-      "topic": "the office potluck",
-      "title": "The office potluck is officially a biohazard 🤢🌶️",
-      "date": "2026-11-06 20:56"
-    },
-    {
       "id": "short_20261107-134809",
       "format": "short",
       "template": "identity_crisis",
@@ -959,6 +951,14 @@
       "topic": "working from home",
       "title": "Fruits Compete to Be the Ultimate Work From Home Snack 🥑💻",
       "date": "2026-12-14 18:02"
+    },
+    {
+      "id": "short_20261214-204915",
+      "format": "short",
+      "template": "recipe_crisis",
+      "topic": "a wedding toast",
+      "title": "Fruits Panic Over Human's Secret Phone Notes 📝😳",
+      "date": "2026-12-14 21:06"
     }
   ],
   "bank_used": []
