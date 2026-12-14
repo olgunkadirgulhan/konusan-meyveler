@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-144917",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Manavda en taze görünme çabası",
-      "title": "Avokado ve Limonun Lüks Hayat Hayali Suya Düştü! 🥑💸",
-      "date": "2026-11-04 14:55"
-    },
-    {
       "id": "short_20261104-174947",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "yaşlanmak / kararmak",
       "title": "Kararmış Meyvelerin İntikamı! Tarif Şoke Etti 🍌🥑",
       "date": "2026-12-14 09:55"
+    },
+    {
+      "id": "short_20261214-144831",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "manavda indirim",
+      "title": "Avokado İndirime Girince Kimlik Krizi Çıktı! 🥑🏷️",
+      "date": "2026-12-14 14:57"
     }
   ],
   "bank_used": [
