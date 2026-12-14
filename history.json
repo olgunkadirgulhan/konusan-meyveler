@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-174947",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "reçel olmak",
-      "title": "Reçel Kavanozunda Kariyer Savaşları! 🍓🍋",
-      "date": "2026-11-04 17:52"
-    },
-    {
       "id": "short_20261105-094818",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "manavda indirim",
       "title": "Avokado İndirime Girince Kimlik Krizi Çıktı! 🥑🏷️",
       "date": "2026-12-14 14:57"
+    },
+    {
+      "id": "short_20261214-174935",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "Pastanın üstüne dizilmek isteyen meyvelerin yarışı",
+      "title": "Pastanın Yıldızı Kim Olacak? 🍓🥑 Mahkemede Kavga Çıktı! ⚖️",
+      "date": "2026-12-14 17:54"
     }
   ],
   "bank_used": [
