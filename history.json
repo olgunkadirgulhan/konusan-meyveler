@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-152501",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "tatil (plaj)",
-      "title": "Plaj Çantasında Tatil Kavgası! 🍉🏖️",
-      "date": "2026-11-05 15:30"
-    },
-    {
       "id": "short_20261105-175141",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "bayram ziyareti",
       "title": "Bayram ziyaretine hangi meyve gidiyor? Tezgâh karıştı! 🥑🧅",
       "date": "2026-12-15 09:54"
+    },
+    {
+      "id": "short_20261215-144820",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "diyet yapan insan",
+      "title": "Pazartesi diyeti buzdolabında nasıl görünüyor? 🥒🍋🥑",
+      "date": "2026-12-15 15:04"
     }
   ],
   "bank_used": [
