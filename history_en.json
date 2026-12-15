@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261107-134809",
-      "format": "short",
-      "template": "identity_crisis",
-      "topic": "Monday morning meeting",
-      "title": "Cucumber has an existential crisis at the Monday meeting 🥒💼",
-      "date": "2026-11-07 13:53"
-    },
-    {
       "id": "long_20261107-170739",
       "format": "long",
       "template": "fridge_office",
@@ -959,6 +951,14 @@
       "topic": "a wedding toast",
       "title": "Fruits Panic Over Human's Secret Phone Notes 📝😳",
       "date": "2026-12-14 21:06"
+    },
+    {
+      "id": "short_20261215-135208",
+      "format": "short",
+      "template": "roast",
+      "topic": "Types of people on Christmas morning",
+      "title": "Orange and Strawberry Battle on Christmas Morning 🍊🎄",
+      "date": "2026-12-15 13:59"
     }
   ],
   "bank_used": []
