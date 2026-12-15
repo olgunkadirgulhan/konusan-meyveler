@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-094818",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "egzotik meyve kıskançlığı",
-      "title": "Ananasın lüks hayatı mahkemelik oldu! 🍍⚖️",
-      "date": "2026-11-05 09:52"
-    },
-    {
       "id": "short_20261105-152501",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "Pastanın üstüne dizilmek isteyen meyvelerin yarışı",
       "title": "Pastanın Yıldızı Kim Olacak? 🍓🥑 Mahkemede Kavga Çıktı! ⚖️",
       "date": "2026-12-14 17:54"
+    },
+    {
+      "id": "short_20261215-094830",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "bayram ziyareti",
+      "title": "Bayram ziyaretine hangi meyve gidiyor? Tezgâh karıştı! 🥑🧅",
+      "date": "2026-12-15 09:54"
     }
   ],
   "bank_used": [
