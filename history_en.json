@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261107-170739",
-      "format": "long",
-      "template": "fridge_office",
-      "topic": "organic vs regular price tag",
-      "title": "Avocado Gets an Organic Price Tag in the Fridge Office 🥑🏷️",
-      "date": "2026-11-07 17:17"
-    },
-    {
       "id": "short_20261107-180334",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "Types of people on Christmas morning",
       "title": "Orange and Strawberry Battle on Christmas Morning 🍊🎄",
       "date": "2026-12-15 13:59"
+    },
+    {
+      "id": "short_20261215-180149",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "the big game party",
+      "title": "The grocery aisle drama before the Big Game 🥑🍋",
+      "date": "2026-12-15 18:03"
     }
   ],
   "bank_used": []
