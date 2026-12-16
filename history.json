@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-144842",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "vitamin yarışı",
-      "title": "Limonun sonu hiç iyi bitmedi! 🍋🍹",
-      "date": "2026-11-06 14:58"
-    },
-    {
       "id": "short_20261106-174901",
       "format": "short",
       "template": "pazar_tezgahi",
@@ -959,6 +951,14 @@
       "topic": "kargo iadesi",
       "title": "Online Kargo İadesinde Tezgâh Karıştı! 📦🥑",
       "date": "2026-12-16 09:54"
+    },
+    {
+      "id": "short_20261216-144956",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "ALES sınavına hazırlanan meyvelerin ders stresi",
+      "title": "Meyvelerin ALES Sınavı Stresi! 🧠🍋",
+      "date": "2026-12-16 14:57"
     }
   ],
   "bank_used": [
