@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261107-204935",
-      "format": "short",
-      "template": "expiration_date",
-      "topic": "Types of fruits on Halloween",
-      "title": "Banana's mid-life crisis before the Halloween party 🍌🎃",
-      "date": "2026-11-07 20:50"
-    },
-    {
       "id": "short_20261108-134812",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "Sneaking into class when late",
       "title": "The DIY foot scrub that ruined the fruits' morning 🥑😭",
       "date": "2026-12-15 20:59"
+    },
+    {
+      "id": "short_20261216-134838",
+      "format": "short",
+      "template": "confessional",
+      "topic": "tax season",
+      "title": "Fruits Try Filing Their Taxes in Reality TV Drama 📝😭",
+      "date": "2026-12-16 13:52"
     }
   ],
   "bank_used": []
