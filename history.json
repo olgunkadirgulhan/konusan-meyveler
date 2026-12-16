@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-094805",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "dedikodu",
-      "title": "Mutfakta Maske Paniği! Yemek miyiz Maske mi? 😱🍅",
-      "date": "2026-11-06 09:55"
-    },
-    {
       "id": "short_20261106-144842",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "Isırılmamak için saklanan meyvelerin komik halleri",
       "title": "Mutfaktaki Tarif İnfaz Listesi! 🍋🥑👞",
       "date": "2026-12-15 17:59"
+    },
+    {
+      "id": "short_20261216-094840",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "kargo iadesi",
+      "title": "Online Kargo İadesinde Tezgâh Karıştı! 📦🥑",
+      "date": "2026-12-16 09:54"
     }
   ],
   "bank_used": [
