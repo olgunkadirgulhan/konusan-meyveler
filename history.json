@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-174901",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "kira zammı",
-      "title": "Kira zammı meyveleri de vurdu! 💸🏠",
-      "date": "2026-11-06 17:53"
-    },
-    {
       "id": "short_20261107-094804",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "ALES sınavına hazırlanan meyvelerin ders stresi",
       "title": "Meyvelerin ALES Sınavı Stresi! 🧠🍋",
       "date": "2026-12-16 14:57"
+    },
+    {
+      "id": "short_20261216-174858",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "spor salonu",
+      "title": "Avokadonun Spor Salonunda Yaşadığı Kalori Şoku! 🥑🏋️",
+      "date": "2026-12-16 17:52"
     }
   ],
   "bank_used": [
