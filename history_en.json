@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261108-204807",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "Thanksgiving dinner with family",
-      "title": "Fruits panic over Thanksgiving recipe twist 🦃😱",
-      "date": "2026-11-08 20:50"
-    },
-    {
       "id": "short_20261109-135102",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "Types of people at the gym",
       "title": "Watermelon Sued Orange for Hogging the Gym Squat Rack 🍉🏋️",
       "date": "2026-12-16 20:53"
+    },
+    {
+      "id": "short_20261217-134851",
+      "format": "short",
+      "template": "expiration_date",
+      "topic": "smoothie bowl influencers",
+      "title": "Banana’s first brown spot ruined the influencer's vibe 🍌🍓",
+      "date": "2026-12-17 13:59"
     }
   ],
   "bank_used": []
