@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-175419",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "fighting over the last chicken sandwich",
-      "title": "Watermelon gets sentenced for stealing protein 🍉⚖️",
-      "date": "2026-11-09 18:03"
-    },
-    {
       "id": "short_20261109-204830",
       "format": "short",
       "template": "recipe_crisis",
@@ -959,6 +951,14 @@
       "topic": "Spotting your crush across the room",
       "title": "Strawberry spotted her fridge crush and Banana paid the price 🍓🍌",
       "date": "2026-12-17 17:58"
+    },
+    {
+      "id": "short_20261217-204832",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "Halloween costume party",
+      "title": "Avocado had an identity crisis at the Halloween party 🥑🎃",
+      "date": "2026-12-17 21:02"
     }
   ],
   "bank_used": []
