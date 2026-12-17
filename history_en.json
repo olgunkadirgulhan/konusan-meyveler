@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-135102",
-      "format": "short",
-      "template": "confessional",
-      "topic": "When your crush walks past you",
-      "title": "Strawberry falls in love with a garbage disposal 🍓🗑️",
-      "date": "2026-11-09 14:18"
-    },
-    {
       "id": "short_20261109-175419",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "smoothie bowl influencers",
       "title": "Banana’s first brown spot ruined the influencer's vibe 🍌🍓",
       "date": "2026-12-17 13:59"
+    },
+    {
+      "id": "short_20261217-175104",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "Spotting your crush across the room",
+      "title": "Strawberry spotted her fridge crush and Banana paid the price 🍓🍌",
+      "date": "2026-12-17 17:58"
     }
   ],
   "bank_used": []
