@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261107-094804",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "piknik",
-      "title": "Karpuz ve Acı Biber Mahkemelik Oldu! 🍉🌶️⚖️",
-      "date": "2026-11-07 09:52"
-    },
-    {
       "id": "short_20261107-144823",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "spor salonu",
       "title": "Avokadonun Spor Salonunda Yaşadığı Kalori Şoku! 🥑🏋️",
       "date": "2026-12-16 17:52"
+    },
+    {
+      "id": "short_20261217-094824",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "tatil (plaj)",
+      "title": "Karpuzun Plaj İtirafı! Tatilcileri Yıkan Gerçek 🍉🏖️",
+      "date": "2026-12-17 09:51"
     }
   ],
   "bank_used": [
