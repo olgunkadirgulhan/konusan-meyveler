@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261107-144823",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "çekirdek / tohum",
-      "title": "Muzun Büyük Soy Krizi! Avokado Fena Bozdu 🍌🥑",
-      "date": "2026-11-07 14:54"
-    },
-    {
       "id": "short_20261107-165013",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "tatil (plaj)",
       "title": "Karpuzun Plaj İtirafı! Tatilcileri Yıkan Gerçek 🍉🏖️",
       "date": "2026-12-17 09:51"
+    },
+    {
+      "id": "short_20261217-144837",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "yaz geldi",
+      "title": "Yaz diyeti tarifinde tezgah karıştı! 🍉🥑",
+      "date": "2026-12-17 14:52"
     }
   ],
   "bank_used": [
