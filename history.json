@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261108-094820",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "aile grup sohbeti",
-      "title": "Aile Grubundan Çıkan Domates Mahkemelik Oldu! 🍅⚖️",
-      "date": "2026-11-08 09:53"
-    },
-    {
       "id": "short_20261108-144816",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "Uludağ'a kış tatiline giden meyveler",
       "title": "Meyvelerin Uludağ Tatili Hayali ve Smoothie Gerçeği! 🏔️🍹",
       "date": "2026-12-17 18:21"
+    },
+    {
+      "id": "short_20261218-094845",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "meyve mi sebze mi",
+      "title": "Acı Biberin Meyve Olduğunu Öğrendiği An! 🌶️🍅",
+      "date": "2026-12-18 09:53"
     }
   ],
   "bank_used": [
