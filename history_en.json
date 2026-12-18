@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-204830",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "Black Friday shopping",
-      "title": "Fruits panic over a Black Friday shopping recipe 🛍️🥑",
-      "date": "2026-11-09 20:58"
-    },
-    {
       "id": "short_20261110-135536",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "Halloween costume party",
       "title": "Avocado had an identity crisis at the Halloween party 🥑🎃",
       "date": "2026-12-17 21:02"
+    },
+    {
+      "id": "short_20261218-134949",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "types of people at a sleepover",
+      "title": "Fruits Picked a Sleepover Fight in the Grocery Aisle 🍓🧅",
+      "date": "2026-12-18 13:53"
     }
   ],
   "bank_used": []
