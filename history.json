@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261108-144816",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "ağaçtan düşmek",
-      "title": "Karpuz Ağaçtan Düştüğünü Sanınca! 🍉🍌",
-      "date": "2026-11-08 15:06"
-    },
-    {
       "id": "short_20261108-174813",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "meyve mi sebze mi",
       "title": "Acı Biberin Meyve Olduğunu Öğrendiği An! 🌶️🍅",
       "date": "2026-12-18 09:53"
+    },
+    {
+      "id": "short_20261218-145331",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "Sınıfta gizlice yemek yiyen meyveler",
+      "title": "Derste Gizlice Yemek Yiyen Meyvenin İtirafı! 🍌🤫",
+      "date": "2026-12-18 15:17"
     }
   ],
   "bank_used": [
