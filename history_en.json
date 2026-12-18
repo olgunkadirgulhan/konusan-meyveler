@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261110-135536",
-      "format": "short",
-      "template": "expiration_date",
-      "topic": "running late for school in the morning",
-      "title": "Banana has a mid-life crisis before the school bus 🍌🚌",
-      "date": "2026-11-10 14:00"
-    },
-    {
       "id": "short_20261110-174827",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "types of people at a sleepover",
       "title": "Fruits Picked a Sleepover Fight in the Grocery Aisle 🍓🧅",
       "date": "2026-12-18 13:53"
+    },
+    {
+      "id": "short_20261218-175725",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "pumpkin spice season",
+      "title": "Avocado's elitist take on the pumpkin spice trend 🥑☕",
+      "date": "2026-12-18 18:08"
     }
   ],
   "bank_used": []
