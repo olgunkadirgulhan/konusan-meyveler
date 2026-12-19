@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261111-174813",
-      "format": "short",
-      "template": "pov",
-      "topic": "farmers market",
-      "title": "Strawberry gets humbled at the farmers market 🍓🥑",
-      "date": "2026-11-11 17:54"
-    },
-    {
       "id": "short_20261111-214828",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "meal prep Sunday",
       "title": "Fruits Panic During Meal Prep Sunday on Fruit Villa 🥑🍉",
       "date": "2026-12-19 18:00"
+    },
+    {
+      "id": "short_20261219-184946",
+      "format": "short",
+      "template": "expiration_date",
+      "topic": "group chat drama",
+      "title": "Avocado panicked in the group chat over a fake brown spot 🥑📱",
+      "date": "2026-12-19 18:53"
     }
   ],
   "bank_used": []
