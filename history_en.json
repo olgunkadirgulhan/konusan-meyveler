@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261111-214828",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "college dorm life",
-      "title": "The dorm fridge roommate drama is out of control 🥑😭",
-      "date": "2026-11-11 21:51"
-    },
-    {
       "id": "short_20261112-134808",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "group chat drama",
       "title": "Avocado panicked in the group chat over a fake brown spot 🥑📱",
       "date": "2026-12-19 18:53"
+    },
+    {
+      "id": "short_20261219-205015",
+      "format": "short",
+      "template": "pov",
+      "topic": "when your real accent slips out",
+      "title": "Avocado's posh accent slips after seeing the brunch bill 🥑🍞",
+      "date": "2026-12-19 21:01"
     }
   ],
   "bank_used": []
