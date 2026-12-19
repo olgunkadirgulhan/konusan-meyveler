@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261111-134810",
-      "format": "short",
-      "template": "confessional",
-      "topic": "gym bros",
-      "title": "Watermelon and Chili Pepper expose Orange's gym workout secret 🏋️‍♂️🍊",
-      "date": "2026-11-11 13:52"
-    },
-    {
       "id": "short_20261111-174813",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "airport security",
       "title": "Fruits Get Detained at Airport Security 🍉✈️",
       "date": "2026-12-19 13:55"
+    },
+    {
+      "id": "long_20261219-173910",
+      "format": "long",
+      "template": "fruit_villa",
+      "topic": "meal prep Sunday",
+      "title": "Fruits Panic During Meal Prep Sunday on Fruit Villa 🥑🍉",
+      "date": "2026-12-19 18:00"
     }
   ],
   "bank_used": []
