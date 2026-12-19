@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-095024",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "Meyvelerin yoğurda karıştırılmama mücadelesi",
-      "title": "Meyve Mahkemesi: Yoğurt hapsine kim girecek? ⚖️🍌",
-      "date": "2026-11-09 10:01"
-    },
-    {
       "id": "short_20261109-144829",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "maaş günü",
       "title": "Maaşın yattığı saniye bitmesi şoku 💸🌶️",
       "date": "2026-12-18 17:55"
+    },
+    {
+      "id": "short_20261219-094851",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "su oranı yarışması",
+      "title": "Sen Sadece Şekerli Su Balonusun! 🍉🥒 Tezgâhta Şok!",
+      "date": "2026-12-19 09:58"
     }
   ],
   "bank_used": [
