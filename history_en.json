@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261110-205055",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "When your real accent slips out",
-      "title": "Pineapple got sued for faking his Australian accent 🍍⚖️",
-      "date": "2026-11-10 20:57"
-    },
-    {
       "id": "short_20261111-134810",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "New Year resolutions",
       "title": "Watermelon sues Cucumber for stealing his hydrated gym vibe 🍉🥒",
       "date": "2026-12-18 20:56"
+    },
+    {
+      "id": "short_20261219-134830",
+      "format": "short",
+      "template": "confessional",
+      "topic": "airport security",
+      "title": "Fruits Get Detained at Airport Security 🍉✈️",
+      "date": "2026-12-19 13:55"
     }
   ],
   "bank_used": []
