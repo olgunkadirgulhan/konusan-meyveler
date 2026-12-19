@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-144829",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "diyetisyen randevusu",
-      "title": "Avokado ve Domatesin Diyetisyen Krizi! 🥑🍅",
-      "date": "2026-11-09 14:53"
-    },
-    {
       "id": "short_20261109-180515",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "su oranı yarışması",
       "title": "Sen Sadece Şekerli Su Balonusun! 🍉🥒 Tezgâhta Şok!",
       "date": "2026-12-19 09:58"
+    },
+    {
+      "id": "short_20261219-141236",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "Meyve salatası kasesinde yer kapma mücadelesi",
+      "title": "Meyve Salatası Krizinde Avokado Şoku! 🥑🥗",
+      "date": "2026-12-19 14:22"
     }
   ],
   "bank_used": [
