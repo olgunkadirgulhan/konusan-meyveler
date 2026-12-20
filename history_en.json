@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261112-134808",
-      "format": "short",
-      "template": "confessional",
-      "topic": "road trip",
-      "title": "The fruit road trip took a turn for the worst 🚗⚡",
-      "date": "2026-11-12 13:49"
-    },
-    {
       "id": "short_20261112-175640",
       "format": "short",
       "template": "recipe_crisis",
@@ -959,6 +951,14 @@
       "topic": "when your real accent slips out",
       "title": "Avocado's posh accent slips after seeing the brunch bill 🥑🍞",
       "date": "2026-12-19 21:01"
+    },
+    {
+      "id": "short_20261220-134832",
+      "format": "short",
+      "template": "roast",
+      "topic": "Monday morning meeting",
+      "title": "Orange's Monday meeting gets ruined by a spicy fact 🍊🌶️",
+      "date": "2026-12-20 13:54"
     }
   ],
   "bank_used": []
