@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261112-175640",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "pumpkin spice season",
-      "title": "Why Pumpkin Spice is a lie 🎃☕",
-      "date": "2026-11-12 17:59"
-    },
-    {
       "id": "short_20261112-204923",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "Monday morning meeting",
       "title": "Orange's Monday meeting gets ruined by a spicy fact 🍊🌶️",
       "date": "2026-12-20 13:54"
+    },
+    {
+      "id": "short_20261220-174709",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "rent is due",
+      "title": "Avocado Demanded Rent Until the Fridge Opened 🥑😱",
+      "date": "2026-12-20 17:59"
     }
   ],
   "bank_used": []
