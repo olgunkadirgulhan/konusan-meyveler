@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261110-095439",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "Meyvelerin kahvaltıda peynirle ilk karşılaşması",
-      "title": "Domatesin Ezine Peyniriyle Yasak Aşkı Mahkemelik! ⚖️🧀",
-      "date": "2026-11-10 10:07"
-    },
-    {
       "id": "short_20261110-145405",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "patronla toplantı",
       "title": "Patronla Toplantıya Giren Avokadonun Zam Kriz! 🥑🍋",
       "date": "2026-12-19 16:55"
+    },
+    {
+      "id": "short_20261220-094825",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "bayram ziyareti",
+      "title": "Kayınvalideye Bayram Ziyareti Tezgâhı Karıştırdı! 🍋🍓",
+      "date": "2026-12-20 09:55"
     }
   ],
   "bank_used": [
