@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261110-175252",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "bayram ziyareti",
-      "title": "Bayramda Limonun Kolonya Travması! 🍋🧼",
-      "date": "2026-11-10 18:00"
-    },
-    {
       "id": "short_20261111-094832",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "kira zammı",
       "title": "Kira Zammı Tezgâhı Karıştırdı! Çorba Beklerken Şok 🥑🍋",
       "date": "2026-12-20 14:42"
+    },
+    {
+      "id": "short_20261220-184841",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "çekirdek / tohum",
+      "title": "Çileğin Tohum Krizi! Tezgâhta Skandal 🍓🥑",
+      "date": "2026-12-20 18:51"
     }
   ],
   "bank_used": [
