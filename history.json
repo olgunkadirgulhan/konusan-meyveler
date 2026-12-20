@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261110-145405",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "meyve salatası seçmeleri",
-      "title": "Meyve Salatası Seçmesinde Çilek Skandalı! 🍅🍓",
-      "date": "2026-11-10 15:01"
-    },
-    {
       "id": "short_20261110-175252",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "bayram ziyareti",
       "title": "Kayınvalideye Bayram Ziyareti Tezgâhı Karıştırdı! 🍋🍓",
       "date": "2026-12-20 09:55"
+    },
+    {
+      "id": "short_20261220-143357",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "kira zammı",
+      "title": "Kira Zammı Tezgâhı Karıştırdı! Çorba Beklerken Şok 🥑🍋",
+      "date": "2026-12-20 14:42"
     }
   ],
   "bank_used": [
