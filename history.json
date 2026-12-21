@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261111-094832",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "Meyvelerin yaş pastaya dizilme telaşı",
-      "title": "Çileğin Yaş Pasta Zirvesi Kavgası! 🍓🎂",
-      "date": "2026-11-11 09:52"
-    },
-    {
       "id": "short_20261111-165659",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "çekirdek / tohum",
       "title": "Çileğin Tohum Krizi! Tezgâhta Skandal 🍓🥑",
       "date": "2026-12-20 18:51"
+    },
+    {
+      "id": "short_20261221-095331",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "Doğum günü pastasına seçilme telaşı",
+      "title": "Pastaya kim çıkacak? Çilek vs Avokado kavgası! 🍓🥑",
+      "date": "2026-12-21 10:03"
     }
   ],
   "bank_used": [
