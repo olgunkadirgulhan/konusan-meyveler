@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261113-180049",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "When your crush actually likes you back",
-      "title": "Avocado thinks he's being 'crushed' by a recipe 🥑😱",
-      "date": "2026-11-13 18:04"
-    },
-    {
       "id": "short_20261113-204821",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "the big game party",
       "title": "Guac and Salsa Threw Hands Before Kickoff 🥑🍅",
       "date": "2026-12-21 13:55"
+    },
+    {
+      "id": "short_20261221-174831",
+      "format": "short",
+      "template": "confessional",
+      "topic": "the weather app lying",
+      "title": "Orange and Chili Pepper fight over vitamin C accuracy 🍊🌶️",
+      "date": "2026-12-21 17:56"
     }
   ],
   "bank_used": []
