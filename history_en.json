@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261114-174843",
-      "format": "long",
-      "template": "fruit_villa",
-      "topic": "job interview",
-      "title": "Fruit Villa job interviews go wrong when Tomato loses his mind 🍅💼",
-      "date": "2026-11-14 18:02"
-    },
-    {
       "id": "short_20261114-184815",
       "format": "short",
       "template": "expiration_date",
@@ -959,6 +951,14 @@
       "topic": "farmers market",
       "title": "Avocado's elitist farmers market rant backfired 🥑💸",
       "date": "2026-12-22 14:00"
+    },
+    {
+      "id": "short_20261222-181904",
+      "format": "short",
+      "template": "confessional",
+      "topic": "Thanksgiving dinner with family",
+      "title": "The fruits thought they were safe from Thanksgiving dinner 🦃",
+      "date": "2026-12-22 18:26"
     }
   ],
   "bank_used": []
