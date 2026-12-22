@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261112-094825",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "kahvaltı sofrası",
-      "title": "Kahvaltıda kimlik krizi! Meğer hepsi meyveymiş 🥑🍅🥒",
-      "date": "2026-11-12 09:54"
-    },
-    {
       "id": "short_20261112-144822",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "diyet yapan insan",
       "title": "Diyet bozan biberin hazin sonu! Smoothie mahkemesi 🍋🌶️",
       "date": "2026-12-21 18:53"
+    },
+    {
+      "id": "short_20261222-094837",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "kış meyvesi olmak",
+      "title": "Muzun acı kış gerçeği! Portakalın ihaneti 🍌🍊",
+      "date": "2026-12-22 09:55"
     }
   ],
   "bank_used": [
