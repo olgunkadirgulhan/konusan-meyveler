@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-134950",
-      "format": "short",
-      "template": "pov",
-      "topic": "Types of students in class",
-      "title": "Chili Pepper exposes Orange during a group project panic 🌶️🍊",
-      "date": "2026-11-15 13:57"
-    },
-    {
       "id": "short_20261115-174842",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "smoothie bowl influencers",
       "title": "Banana ruins Strawberry's aesthetic with a berry fact 🍓🍌",
       "date": "2026-12-23 14:47"
+    },
+    {
+      "id": "short_20261223-174837",
+      "format": "short",
+      "template": "recipe_crisis",
+      "topic": "job interview",
+      "title": "Fruits thought they were getting hired but it’s a shopping list 😭🛒",
+      "date": "2026-12-23 18:42"
     }
   ],
   "bank_used": []
