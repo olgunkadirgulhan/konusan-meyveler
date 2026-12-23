@@ -28,6 +28,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE / 'studio3d'))
+import sahne  # noqa: E402  3D look (ENGINE3D=on)
 from meyve import lang, notify, render, writer  # noqa: E402
 from meyve.cast import CAST  # noqa: E402
 
@@ -208,7 +210,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     (out / 'script.json').write_text(json.dumps(sc, indent=2, ensure_ascii=False), encoding='utf-8')
     try:
-        mp4, dur = render.render(sc, out, preview_png=out / 'thumb.png')
+        mp4, dur = sahne.render(sc, out, 'en' if os.environ.get('CONTENT_LANG') == 'en' else 'tr', out / 'thumb.png') or render.render(sc, out, preview_png=out / 'thumb.png')
     except Exception as e:
         traceback.print_exc(); gh_annotation('error', f'render failed: {e}')
         notify.message(f"🍋 {lang.S['channel']}: render failed — {str(e)[:300]}"); raise SystemExit(1)

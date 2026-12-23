@@ -53,7 +53,7 @@ jobs:
     needs: guard
     if: always() && ((github.event_name != 'schedule' && !inputs.auto) || needs.guard.outputs.go == '1')
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 200
     env:
       PYTHONUTF8: "1"
     steps:
@@ -64,6 +64,8 @@ jobs:
           cache: pip
       - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev pkg-config
       - run: pip install -r requirements.txt
+      - if: vars.ENGINE3D == 'on'
+        run: npm i --no-save --no-audit --no-fund playwright@1.56   # 3D engine runs in the preinstalled Chrome
       - uses: actions/cache@v4
         with:
           path: ~/.cache/meyve
@@ -71,6 +73,9 @@ jobs:
           restore-keys: meyve-tts-
       - name: Run pipeline
         env:
+          ENGINE3D: ${{ vars.ENGINE3D }}
+          FS_EMAIL: ${{ secrets.FS_EMAIL }}
+          FS_PW: ${{ secrets.FS_PW }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION }}
