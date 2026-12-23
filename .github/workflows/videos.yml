@@ -26,7 +26,7 @@ permissions:
   actions: write  # yükleme sonrası comments.yml'yi tetiklemek için
 
 concurrency:
-  group: repo-writes
+  group: videos   # own group: a 3D video takes about an hour, a shared group cancelled the other language
   cancel-in-progress: false
 
 jobs:
