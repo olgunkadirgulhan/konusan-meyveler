@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261113-095023",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "Meyvelerin cuma akşamı hafta sonu heyecanı",
-      "title": "Avokado'nun Brunch hayali suya düştü! 🥑🍋",
-      "date": "2026-11-13 09:55"
-    },
-    {
       "id": "short_20261113-144901",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "Mutfak tezgahında gece gezintisi yapan meyveler",
       "title": "Pazarda Kriz: Müşteri Kimi Seçti? 🥑🧅",
       "date": "2026-12-22 18:17"
+    },
+    {
+      "id": "short_20261223-094920",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "El Nino sıcaklarında buzdolabına sığınma mücadelesi",
+      "title": "Buzdolabı Savaşları: Avokado vs Karpuz! 🥑🍉",
+      "date": "2026-12-23 11:06"
     }
   ],
   "bank_used": [
