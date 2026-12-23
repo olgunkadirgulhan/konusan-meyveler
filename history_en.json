@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-174842",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "airport security",
-      "title": "Chili Pepper runs fridge security until human intervenes 🌶️🍉",
-      "date": "2026-11-15 17:56"
-    },
-    {
       "id": "short_20261115-205028",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "job interview",
       "title": "Fruits thought they were getting hired but it’s a shopping list 😭🛒",
       "date": "2026-12-23 18:42"
+    },
+    {
+      "id": "short_20261223-204823",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "tipping screens",
+      "title": "Avocado lost his mind over a 20 percent tip prompt 🥑💸",
+      "date": "2026-12-23 21:18"
     }
   ],
   "bank_used": []
