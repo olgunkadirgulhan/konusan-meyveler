@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-134833",
-      "format": "short",
-      "template": "pov",
-      "topic": "Halloween costume party",
-      "title": "Strawberry threw a costume party and exposed everyone 🍓🎃",
-      "date": "2026-11-16 13:49"
-    },
-    {
       "id": "short_20261116-180127",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "different types of people at the gym",
       "title": "Gym Bro Watermelon got skipped for a lazy Banana 🍉🍌",
       "date": "2026-12-24 15:12"
+    },
+    {
+      "id": "short_20261224-174852",
+      "format": "short",
+      "template": "confessional",
+      "topic": "acting normal around your crush",
+      "title": "Strawberry got caught staring at her fruit bowl crush 🍓😳",
+      "date": "2026-12-24 19:24"
     }
   ],
   "bank_used": []
