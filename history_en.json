@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-180127",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "the HOA meeting",
-      "title": "Avocado tries to run the Fridge HOA and gets picked 🥑🏠",
-      "date": "2026-11-16 18:10"
-    },
-    {
       "id": "short_20261116-205129",
       "format": "short",
       "template": "recipe_crisis",
@@ -959,6 +951,14 @@
       "topic": "acting normal around your crush",
       "title": "Strawberry got caught staring at her fruit bowl crush 🍓😳",
       "date": "2026-12-24 19:24"
+    },
+    {
+      "id": "short_20261224-204824",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "keto diet",
+      "title": "Banana had an identity crisis after keto canceled him 🍌🥑",
+      "date": "2026-12-24 21:38"
     }
   ],
   "bank_used": []
