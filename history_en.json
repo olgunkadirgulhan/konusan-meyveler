@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-205028",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Types of fruits at the gym",
-      "title": "Watermelon sues Banana for gym etiquette in fruit court 🍉⚖️",
-      "date": "2026-11-15 20:52"
-    },
-    {
       "id": "short_20261116-134833",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "tipping screens",
       "title": "Avocado lost his mind over a 20 percent tip prompt 🥑💸",
       "date": "2026-12-23 21:18"
+    },
+    {
+      "id": "short_20261224-134859",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "different types of people at the gym",
+      "title": "Gym Bro Watermelon got skipped for a lazy Banana 🍉🍌",
+      "date": "2026-12-24 15:12"
     }
   ],
   "bank_used": []
