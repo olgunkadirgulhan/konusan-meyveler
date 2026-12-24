@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261114-144825",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "iş görüşmesi",
-      "title": "İş Görüşmesinde Yalan Söyleyen Avokado Mahkemelik Oldu! 🥑⚖️",
-      "date": "2026-11-14 14:55"
-    },
-    {
       "id": "short_20261114-164844",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "Motokuryeden sipariş bekleyen sabırsız meyveler",
       "title": "Kurye bekleyen Biber'in acı kimlik krizi! 🌶️🛵",
       "date": "2026-12-24 11:20"
+    },
+    {
+      "id": "short_20261224-145122",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "Meyve salatası kasesinde yer kapma mücadelesi",
+      "title": "Meyve Salatasında Ananas Kriz Çıkardı! 🍍🧅",
+      "date": "2026-12-24 16:46"
     }
   ],
   "bank_used": [
