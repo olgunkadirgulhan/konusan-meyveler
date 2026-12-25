@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-175747",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "sağlıklı beslenme",
-      "title": "Diyet smoothie yaparken blendere giren meyvelerin dramı 🥑🍊",
-      "date": "2026-11-15 18:05"
-    },
-    {
       "id": "short_20261116-094836",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "spor salonu",
       "title": "Spor salonunda Portakal terörü! 🍊💪",
       "date": "2026-12-25 15:00"
+    },
+    {
+      "id": "short_20261225-174832",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "ofiste öğle yemeği",
+      "title": "Ofiste diyet krizi! Avokado vs Lahmacun 🥑🍕",
+      "date": "2026-12-25 19:02"
     }
   ],
   "bank_used": [
