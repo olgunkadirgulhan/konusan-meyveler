@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-144823",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "ilk buluşma",
-      "title": "İlk buluşması felaketle biten Avokado mahkemelik oldu! 🥑⚖️",
-      "date": "2026-11-15 14:54"
-    },
-    {
       "id": "short_20261115-175747",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "yaz geldi",
       "title": "Yaz Geldi Buzdolabı Karıştı! Karpuz Mahkemede 🍉⚖️",
       "date": "2026-12-25 12:17"
+    },
+    {
+      "id": "short_20261225-144844",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "spor salonu",
+      "title": "Spor salonunda Portakal terörü! 🍊💪",
+      "date": "2026-12-25 15:00"
     }
   ],
   "bank_used": [
