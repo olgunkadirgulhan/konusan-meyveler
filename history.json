@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-094817",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "egzotik meyve kıskançlığı",
-      "title": "Egzotik Meyveler Mutfakta Tarif Paniğinde! 🥑🍍",
-      "date": "2026-11-15 09:56"
-    },
-    {
       "id": "short_20261115-144823",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "kargo iadesi",
       "title": "Sipariş Ettiği Avokadoyu İade Eden Müşteri Şoku! 🥑📦",
       "date": "2026-12-24 19:27"
+    },
+    {
+      "id": "short_20261225-094825",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "yaz geldi",
+      "title": "Yaz Geldi Buzdolabı Karıştı! Karpuz Mahkemede 🍉⚖️",
+      "date": "2026-12-25 12:17"
     }
   ],
   "bank_used": [
