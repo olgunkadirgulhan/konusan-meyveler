@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-205129",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "When your regional accent slips out",
-      "title": "Avocado's accent slips when the recipe comes out 🥑😱",
-      "date": "2026-11-16 20:55"
-    },
-    {
       "id": "short_20261117-134914",
       "format": "short",
       "template": "identity_crisis",
@@ -959,6 +951,14 @@
       "topic": "keto diet",
       "title": "Banana had an identity crisis after keto canceled him 🍌🥑",
       "date": "2026-12-24 21:38"
+    },
+    {
+      "id": "short_20261225-134824",
+      "format": "short",
+      "template": "fridge_after_dark",
+      "topic": "road trip",
+      "title": "Avocado Ruined the Road Trip Playlist in the Fridge 🥑🎵",
+      "date": "2026-12-25 14:09"
     }
   ],
   "bank_used": []
