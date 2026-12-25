@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261117-134914",
-      "format": "short",
-      "template": "identity_crisis",
-      "topic": "performance review",
-      "title": "Strawberry failed her annual fruit review 🍓💼",
-      "date": "2026-11-17 13:54"
-    },
-    {
       "id": "short_20261117-175516",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "road trip",
       "title": "Avocado Ruined the Road Trip Playlist in the Fridge 🥑🎵",
       "date": "2026-12-25 14:09"
+    },
+    {
+      "id": "short_20261225-174851",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "rent is due",
+      "title": "Watermelon gets taken to fruit court over unpaid rent 🍉🥑",
+      "date": "2026-12-25 18:50"
     }
   ],
   "bank_used": []
