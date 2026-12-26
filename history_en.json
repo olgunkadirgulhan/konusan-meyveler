@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261118-174857",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "Trying to act normal around your crush",
-      "title": "Fruits fail to act normal around their supermarket crush 🍓🍌🥑",
-      "date": "2026-11-18 18:00"
-    },
-    {
       "id": "short_20261118-205532",
       "format": "short",
       "template": "identity_crisis",
@@ -959,6 +951,14 @@
       "topic": "the self-checkout machine",
       "title": "Tomato goes to court for self-checkout fraud 🍅⚖️",
       "date": "2026-12-26 18:47"
+    },
+    {
+      "id": "short_20261226-194826",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "New Year resolutions",
+      "title": "Choosing the wrong fruit for New Year resolutions 🛒🧅",
+      "date": "2026-12-26 21:39"
     }
   ],
   "bank_used": []
