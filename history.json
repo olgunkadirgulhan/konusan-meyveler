@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-174816",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "smoothie",
-      "title": "Avokado ve Muzun Potasyum Kavgası! 🥑🍌",
-      "date": "2026-11-16 17:59"
-    },
-    {
       "id": "short_20261117-094822",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "piknik",
       "title": "Piknikte Karpuz krizi! Mahkeme kuruldu ⚖️🍉",
       "date": "2026-12-26 17:33"
+    },
+    {
+      "id": "short_20261226-184847",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "smoothie seçmeleri",
+      "title": "Pazarda Detoks Savaşı: Smoothie'ye Kim Girecek? 🍓🥑",
+      "date": "2026-12-26 20:41"
     }
   ],
   "bank_used": [
