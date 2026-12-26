@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261118-134826",
-      "format": "short",
-      "template": "pov",
-      "topic": "the self-checkout machine",
-      "title": "Lemon and Banana fight at the self checkout machine 🍋🍌",
-      "date": "2026-11-18 13:50"
-    },
-    {
       "id": "short_20261118-174857",
       "format": "short",
       "template": "grocery_aisle",
@@ -959,6 +951,14 @@
       "topic": "Types of friends at a sleepover",
       "title": "The fruit sleepover vibes went sour real quick 🍓🍌🥑",
       "date": "2026-12-26 14:52"
+    },
+    {
+      "id": "short_20261226-174836",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "the self-checkout machine",
+      "title": "Tomato goes to court for self-checkout fraud 🍅⚖️",
+      "date": "2026-12-26 18:47"
     }
   ],
   "bank_used": []
