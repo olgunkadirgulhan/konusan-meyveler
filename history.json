@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-094836",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "ağaçtan düşmek",
-      "title": "Ağaçtan Düşen Avokadonun Dramı! 🥑💥",
-      "date": "2026-11-16 09:55"
-    },
-    {
       "id": "short_20261116-144835",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "ofiste öğle yemeği",
       "title": "Ofiste diyet krizi! Avokado vs Lahmacun 🥑🍕",
       "date": "2026-12-25 19:02"
+    },
+    {
+      "id": "short_20261226-095052",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "Meyveli pastaya seçilmek isteyen meyvelerin heyecanı",
+      "title": "Meyveli pastaya seçilen Domates'in acı kimlik krizi! 🍓🍅",
+      "date": "2026-12-26 11:01"
     }
   ],
   "bank_used": [
