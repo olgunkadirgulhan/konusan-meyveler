@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261117-205130",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "Types of fruits at a sleepover",
-      "title": "Fruits try to survive a dramatic sleepover 🍌🍉",
-      "date": "2026-11-17 21:00"
-    },
-    {
       "id": "short_20261118-134826",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "a wedding toast",
       "title": "Onion stole the spot at the wedding toast 🧅💍",
       "date": "2026-12-25 22:11"
+    },
+    {
+      "id": "short_20261226-135114",
+      "format": "short",
+      "template": "pov",
+      "topic": "Types of friends at a sleepover",
+      "title": "The fruit sleepover vibes went sour real quick 🍓🍌🥑",
+      "date": "2026-12-26 14:52"
     }
   ],
   "bank_used": []
