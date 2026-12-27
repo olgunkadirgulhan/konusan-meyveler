@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261117-173853",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "yaz geldi",
-      "title": "Pazarda Karpuzu Tokatlayanlara Sert Tepki! 🍉😂",
-      "date": "2026-11-17 17:53"
-    },
-    {
       "id": "short_20261118-100344",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "iş görüşmesi",
       "title": "Mülakatta CV'si yalan çıkan Avokado mahkemeye düştü! ⚖️🥑",
       "date": "2026-12-27 16:16"
+    },
+    {
+      "id": "short_20261227-174830",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "ilk buluşma",
+      "title": "İlk Buluşma Tarifinde Büyük Kriz! 🥑🧅",
+      "date": "2026-12-27 19:34"
     }
   ],
   "bank_used": [
