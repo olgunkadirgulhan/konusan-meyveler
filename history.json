@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261117-144844",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "çekirdek / tohum",
-      "title": "Karpuzun evlat nöbeti! Limon fena bozuldu 🍉🍋",
-      "date": "2026-11-17 14:54"
-    },
-    {
       "id": "short_20261117-173853",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "kira zammı",
       "title": "Soğan'a Kira Zammı Şoku! Evden Atılıyor 🧅💸",
       "date": "2026-12-27 11:52"
+    },
+    {
+      "id": "short_20261227-144827",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "iş görüşmesi",
+      "title": "Mülakatta CV'si yalan çıkan Avokado mahkemeye düştü! ⚖️🥑",
+      "date": "2026-12-27 16:16"
     }
   ],
   "bank_used": [
