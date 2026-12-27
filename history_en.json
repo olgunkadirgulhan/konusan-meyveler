@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261119-175235",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "Fruits in a zombie apocalypse",
-      "title": "Fruits think they're being eaten but it's actually worse 🥑🥒",
-      "date": "2026-11-19 18:12"
-    },
-    {
       "id": "short_20261119-205356",
       "format": "short",
       "template": "confessional",
@@ -959,6 +951,14 @@
       "topic": "tax season",
       "title": "Avocado tried filing taxes for his luxury net worth 🥑💸",
       "date": "2026-12-27 19:04"
+    },
+    {
+      "id": "short_20261227-204834",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "working from home",
+      "title": "The supermarket shelf battle for work from home 🧅🥑",
+      "date": "2026-12-27 22:05"
     }
   ],
   "bank_used": []
