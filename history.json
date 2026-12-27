@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261117-094822",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "kış meyvesi olmak",
-      "title": "Portakal Aslında Kış Meyvesi Değil mi? 🍊🥶",
-      "date": "2026-11-17 09:50"
-    },
-    {
       "id": "short_20261117-144844",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "smoothie seçmeleri",
       "title": "Pazarda Detoks Savaşı: Smoothie'ye Kim Girecek? 🍓🥑",
       "date": "2026-12-26 20:41"
+    },
+    {
+      "id": "short_20261227-094835",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "kira zammı",
+      "title": "Soğan'a Kira Zammı Şoku! Evden Atılıyor 🧅💸",
+      "date": "2026-12-27 11:52"
     }
   ],
   "bank_used": [
