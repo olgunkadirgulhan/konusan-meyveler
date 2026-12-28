@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261119-205356",
-      "format": "short",
-      "template": "confessional",
-      "topic": "smoothie bowl influencers",
-      "title": "Strawberry got blended for an aesthetic smoothie bowl 🍓🌪️",
-      "date": "2026-11-19 21:01"
-    },
-    {
       "id": "short_20261120-135123",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "working from home",
       "title": "The supermarket shelf battle for work from home 🧅🥑",
       "date": "2026-12-27 22:05"
+    },
+    {
+      "id": "short_20261228-134822",
+      "format": "short",
+      "template": "confessional",
+      "topic": "roommate rules",
+      "title": "Avocado made strict fridge rules before the blender arrived 🥑⚡",
+      "date": "2026-12-28 14:49"
     }
   ],
   "bank_used": []
