@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261118-145233",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Meyve sepetinde ani kavga çıkması",
-      "title": "Görümce Çatlatan Maske Tarifi! 🍋🔥",
-      "date": "2026-11-18 14:59"
-    },
-    {
       "id": "short_20261118-181455",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "su oranı yarışması",
       "title": "Salatalık Meyve Çıktı! Buzdolabında Kimlik Krizi 🥒😱",
       "date": "2026-12-28 11:56"
+    },
+    {
+      "id": "short_20261228-145236",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "Isırılmamak için saklanan meyvelerin komik halleri",
+      "title": "Buzdolabında acı gerçekler! Avokado ve Acı Biber kaçıyor 🥑🌶️",
+      "date": "2026-12-28 17:28"
     }
   ],
   "bank_used": [
