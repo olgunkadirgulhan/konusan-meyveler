@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261118-181455",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "pahalı olmak",
-      "title": "Avokadonun piyasa değeri şok etti! 🥑💸",
-      "date": "2026-11-18 18:18"
-    },
-    {
       "id": "short_20261119-094827",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "Isırılmamak için saklanan meyvelerin komik halleri",
       "title": "Buzdolabında acı gerçekler! Avokado ve Acı Biber kaçıyor 🥑🌶️",
       "date": "2026-12-28 17:28"
+    },
+    {
+      "id": "short_20261228-184946",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "Bankada sıra numarası bekleyen sabırsız meyveler",
+      "title": "Pazarda Avokado ve Portakal Kavga Etti! Müşteri Kimi Seçti? 🍊🥑",
+      "date": "2026-12-28 20:28"
     }
   ],
   "bank_used": [
