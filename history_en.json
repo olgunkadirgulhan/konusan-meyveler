@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261120-135123",
-      "format": "short",
-      "template": "roast",
-      "topic": "Running late for school in the morning",
-      "title": "Avocado and Banana roast each other while running late 🥑🍌",
-      "date": "2026-11-20 13:56"
-    },
-    {
       "id": "short_20261120-174956",
       "format": "short",
       "template": "identity_crisis",
@@ -959,6 +951,14 @@
       "topic": "roommate rules",
       "title": "Avocado made strict fridge rules before the blender arrived 🥑⚡",
       "date": "2026-12-28 14:49"
+    },
+    {
+      "id": "short_20261228-174825",
+      "format": "short",
+      "template": "roast",
+      "topic": "organic vs regular price tag",
+      "title": "The Organic section is actually a high-stakes roast battle 🍓💸",
+      "date": "2026-12-28 19:11"
     }
   ],
   "bank_used": []
