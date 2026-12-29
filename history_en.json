@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261121-174834",
-      "format": "long",
-      "template": "fruit_villa",
-      "topic": "airport security",
-      "title": "Fruits Get Stuck in Airport Security at Fruit Villa TSA ✈️ 🍓",
-      "date": "2026-11-21 18:01"
-    },
-    {
       "id": "short_20261121-185050",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "the HOA meeting",
       "title": "Watermelon gets sued by Avocado over HOA lawn rules 🍉 HOA drama!",
       "date": "2026-12-29 19:00"
+    },
+    {
+      "id": "short_20261229-204817",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "airport security",
+      "title": "Fruits fight to be chosen as airport snacks 🍉✈️",
+      "date": "2026-12-29 22:37"
     }
   ],
   "bank_used": []
