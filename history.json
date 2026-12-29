@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261119-182235",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "Meyve salatasına girmemek için saklanan meyveler",
-      "title": "Avokado meyve salatasından kaçtı ama sonu fena oldu! 🥑😱",
-      "date": "2026-11-19 18:31"
-    },
-    {
       "id": "short_20261120-095259",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "reçel olmak",
       "title": "Çilek Reçel Olup Zengin Olacağını Sandı! 🍓🍋",
       "date": "2026-12-29 16:00"
+    },
+    {
+      "id": "short_20261229-174826",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "smoothie",
+      "title": "Smoothie mahkemesinde kıyamet koptu! 🥑⚖️",
+      "date": "2026-12-29 20:09"
     }
   ],
   "bank_used": [
