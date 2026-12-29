@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261119-150128",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "Akşam yemeğini son anda kurtarma çabası",
-      "title": "Akşam Yemeği Krizinde Avokadonun Şok Sonu! 🥑😱",
-      "date": "2026-11-19 15:25"
-    },
-    {
       "id": "short_20261119-182235",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "buzdolabında gece",
       "title": "Gece 02:00'de Buzdolabında Tarif Paniği! 🍋🧅",
       "date": "2026-12-29 11:23"
+    },
+    {
+      "id": "short_20261229-144825",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "reçel olmak",
+      "title": "Çilek Reçel Olup Zengin Olacağını Sandı! 🍓🍋",
+      "date": "2026-12-29 16:00"
     }
   ],
   "bank_used": [
