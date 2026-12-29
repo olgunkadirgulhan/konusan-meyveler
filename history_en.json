@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261121-134827",
-      "format": "short",
-      "template": "fridge_after_dark",
-      "topic": "When your crush actually likes you back",
-      "title": "When your crush texts back and the whole fridge panics 🍓❤️",
-      "date": "2026-11-21 14:10"
-    },
-    {
       "id": "long_20261121-174834",
       "format": "long",
       "template": "fruit_villa",
@@ -959,6 +951,14 @@
       "topic": "the big game party",
       "title": "The Fruits Prepped for the Big Game Party But Got Ghosted 🥑🏈",
       "date": "2026-12-29 15:13"
+    },
+    {
+      "id": "short_20261229-174857",
+      "format": "short",
+      "template": "fruit_court_short",
+      "topic": "the HOA meeting",
+      "title": "Watermelon gets sued by Avocado over HOA lawn rules 🍉 HOA drama!",
+      "date": "2026-12-29 19:00"
     }
   ],
   "bank_used": []
