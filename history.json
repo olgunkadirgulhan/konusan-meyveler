@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261120-144909",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "turşu tehlikesi",
-      "title": "Ev arkadaşını turşu yapmaya çalışan Biber'in sonu! ⚖️🌶️",
-      "date": "2026-11-20 14:52"
-    },
-    {
       "id": "short_20261120-175553",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "sağlıklı beslenme",
       "title": "Pazartesi diyeti buzdolabını karıştırdı! 🍊🍋🍌",
       "date": "2026-12-30 11:48"
+    },
+    {
+      "id": "short_20261230-144844",
+      "format": "short",
+      "template": "kimlik_krizi",
+      "topic": "çekirdek / tohum",
+      "title": "Muz ve Acı Biber'in Çekirdek Şoku 🍌🌶️",
+      "date": "2026-12-30 16:24"
     }
   ],
   "bank_used": [
