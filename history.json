@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261120-095259",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "Dondurma makinesinden kaçmaya çalışan meyveler",
-      "title": "Dondurma makinesinden kaçan meyvelerin sonu 🍦😭",
-      "date": "2026-11-20 10:12"
-    },
-    {
       "id": "short_20261120-144909",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "smoothie",
       "title": "Smoothie mahkemesinde kıyamet koptu! 🥑⚖️",
       "date": "2026-12-29 20:09"
+    },
+    {
+      "id": "short_20261230-094835",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "sağlıklı beslenme",
+      "title": "Pazartesi diyeti buzdolabını karıştırdı! 🍊🍋🍌",
+      "date": "2026-12-30 11:48"
     }
   ],
   "bank_used": [
