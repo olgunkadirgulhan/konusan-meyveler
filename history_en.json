@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261121-205209",
-      "format": "short",
-      "template": "grocery_aisle",
-      "topic": "Opening spicy snacks in class",
-      "title": "Chili Pepper Tries to Get Picked for Class 🌶️",
-      "date": "2026-11-21 20:54"
-    },
-    {
       "id": "short_20261122-134915",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "tipping screens",
       "title": "Avocado finds out he's a berry and spins a tip screen 🥑💳",
       "date": "2026-12-30 15:19"
+    },
+    {
+      "id": "short_20261230-174829",
+      "format": "short",
+      "template": "pov",
+      "topic": "smoothie bowl influencers",
+      "title": "Strawberry forced everyone to pose for a smoothie bowl 🍓📸",
+      "date": "2026-12-30 19:19"
     }
   ],
   "bank_used": []
