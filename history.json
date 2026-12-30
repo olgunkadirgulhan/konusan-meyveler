@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261120-175553",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "Meyveli pasta tarifine seçilme mücadelesi",
-      "title": "Pastanın Kraliçesi Kim? Meyveler Birbirine Girdi! 🍓🎂",
-      "date": "2026-11-20 17:58"
-    },
-    {
       "id": "short_20261121-094819",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "çekirdek / tohum",
       "title": "Muz ve Acı Biber'in Çekirdek Şoku 🍌🌶️",
       "date": "2026-12-30 16:24"
+    },
+    {
+      "id": "short_20261230-174827",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "yaşlanmak / kararmak",
+      "title": "Muz ve Avokado'nun Kararma Paniği! 🍌🥑",
+      "date": "2026-12-30 19:54"
     }
   ],
   "bank_used": [
