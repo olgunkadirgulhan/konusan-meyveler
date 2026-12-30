@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-134915",
-      "format": "short",
-      "template": "pov",
-      "topic": "Fruits reacting to sudden freezing weather",
-      "title": "Fruits survive a kitchen ice age ❄️🍌",
-      "date": "2026-11-22 14:14"
-    },
-    {
       "id": "short_20261122-174822",
       "format": "short",
       "template": "recipe_crisis",
@@ -959,6 +951,14 @@
       "topic": "smoothie bowl influencers",
       "title": "Strawberry forced everyone to pose for a smoothie bowl 🍓📸",
       "date": "2026-12-30 19:19"
+    },
+    {
+      "id": "short_20261230-205038",
+      "format": "short",
+      "template": "confessional",
+      "topic": "Types of fruits at the gym",
+      "title": "Fruits trying to survive the gym is a mess 🏋️‍♂️🍌",
+      "date": "2026-12-30 22:08"
     }
   ],
   "bank_used": []
