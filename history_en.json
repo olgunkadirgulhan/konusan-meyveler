@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-174822",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "Types of friends at a sleepover",
-      "title": "Fruits panic over a 2 AM sleepover recipe 🥑🥒",
-      "date": "2026-11-22 17:57"
-    },
-    {
       "id": "short_20261122-204810",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "Types of fruits at the gym",
       "title": "Fruits trying to survive the gym is a mess 🏋️‍♂️🍌",
       "date": "2026-12-30 22:08"
+    },
+    {
+      "id": "short_20261231-134825",
+      "format": "short",
+      "template": "expiration_date",
+      "topic": "acting normal around your crush",
+      "title": "Banana had a 30-second aging crisis in front of his crush 🍌😭",
+      "date": "2026-12-31 14:41"
     }
   ],
   "bank_used": []
