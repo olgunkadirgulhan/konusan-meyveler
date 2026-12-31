@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261121-094819",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "yaşlanmak / kararmak",
-      "title": "Buzdolabında Yaşlanma Krizi! Kararan Meyveler Ne Yapacak? 😱🍌",
-      "date": "2026-11-21 09:54"
-    },
-    {
       "id": "short_20261121-141502",
       "format": "short",
       "template": "kimlik_krizi",
@@ -959,6 +951,14 @@
       "topic": "yaşlanmak / kararmak",
       "title": "Muz ve Avokado'nun Kararma Paniği! 🍌🥑",
       "date": "2026-12-30 19:54"
+    },
+    {
+      "id": "short_20261231-094900",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "kayınvalide geliyor",
+      "title": "Kayınvalide baskını! Buzdolabında OHAL ilan edildi 🧅🌶️",
+      "date": "2026-12-31 11:15"
     }
   ],
   "bank_used": [
