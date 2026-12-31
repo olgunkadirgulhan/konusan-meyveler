@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261121-141502",
-      "format": "short",
-      "template": "kimlik_krizi",
-      "topic": "Trafikte sıkışıp kalan meyvelerin komik dramı",
-      "title": "Trafikte Salçaya Dönüşen Domatesin Dramı! 🍅🚗",
-      "date": "2026-11-21 14:22"
-    },
-    {
       "id": "short_20261121-161016",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "kayınvalide geliyor",
       "title": "Kayınvalide baskını! Buzdolabında OHAL ilan edildi 🧅🌶️",
       "date": "2026-12-31 11:15"
+    },
+    {
+      "id": "short_20261231-144816",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "dedikodu",
+      "title": "Buzdolabında Skandal Dedikodu! Kim Melez Çıktı? 🍋🥑",
+      "date": "2026-12-31 16:13"
     }
   ],
   "bank_used": [
