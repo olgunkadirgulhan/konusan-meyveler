@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261121-161016",
-      "format": "short",
-      "template": "anlatiyor",
-      "topic": "egzotik meyve kıskançlığı",
-      "title": "Ananasın Aristokrat Havası Limona Çarptı! 🍍🍋",
-      "date": "2026-11-21 16:20"
-    },
-    {
       "id": "short_20261122-094851",
       "format": "short",
       "template": "meyve_mahkemesi",
@@ -959,6 +951,14 @@
       "topic": "dedikodu",
       "title": "Buzdolabında Skandal Dedikodu! Kim Melez Çıktı? 🍋🥑",
       "date": "2026-12-31 16:13"
+    },
+    {
+      "id": "short_20261231-174857",
+      "format": "short",
+      "template": "anlatiyor",
+      "topic": "sosyal medya",
+      "title": "Çilek fenomenliği bırakıyor! Sosyal medya yalanı patladı 🍓🍌",
+      "date": "2026-12-31 19:26"
     }
   ],
   "bank_used": [
