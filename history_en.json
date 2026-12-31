@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-204810",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "the self-checkout machine",
-      "title": "Avocado sues Banana at Fruit Court for self-checkout fraud 🥑⚖️",
-      "date": "2026-11-22 20:49"
-    },
-    {
       "id": "short_20261123-135623",
       "format": "short",
       "template": "pov",
@@ -959,6 +951,14 @@
       "topic": "acting normal around your crush",
       "title": "Banana had a 30-second aging crisis in front of his crush 🍌😭",
       "date": "2026-12-31 14:41"
+    },
+    {
+      "id": "short_20261231-174837",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "Thanksgiving dinner with family",
+      "title": "Strawberry got kicked out of Berry Thanksgiving 😭🍓",
+      "date": "2026-12-31 19:03"
     }
   ],
   "bank_used": []
