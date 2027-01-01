@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-141646",
-      "format": "short",
-      "template": "tarif_krizi",
-      "topic": "pazarda seçilmemek",
-      "title": "Maaş Günü Manavda Avokado Dramı! 🥑🍋",
-      "date": "2026-11-22 14:21"
-    },
-    {
       "id": "short_20261122-175842",
       "format": "short",
       "template": "pazar_tezgahi",
@@ -959,6 +951,14 @@
       "topic": "Meyveli pastaya süs seçilme heyecanı",
       "title": "Çilek ve Avokado Pasta İçi Kavgası! Mahkemede Şok Karar 🍓🥑",
       "date": "2027-01-01 15:36"
+    },
+    {
+      "id": "short_20270101-164244",
+      "format": "short",
+      "template": "pazar_tezgahi",
+      "topic": "diyetisyen randevusu",
+      "title": "Diyet Listesi İçin Pazara Gelen Müşterinin Seçimi! 🥒🥑",
+      "date": "2027-01-01 19:00"
     }
   ],
   "bank_used": [
