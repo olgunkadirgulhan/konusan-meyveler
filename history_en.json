@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261123-174851",
-      "format": "short",
-      "template": "roast",
-      "topic": "types of people at the gym",
-      "title": "Watermelon and Orange Roast Each Other at the Gym 🍉🍊",
-      "date": "2026-11-23 17:56"
-    },
-    {
       "id": "short_20261123-204858",
       "format": "short",
       "template": "fridge_after_dark",
@@ -959,6 +951,14 @@
       "topic": "When your hidden accent accidentally slips out",
       "title": "Avocado panicked and his real accent slipped out 🥑😭",
       "date": "2026-12-31 21:57"
+    },
+    {
+      "id": "short_20270101-135126",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "opening loud snacks in quiet rooms",
+      "title": "Fruits compete for the quietest office snack 🤫🍎",
+      "date": "2027-01-01 15:56"
     }
   ],
   "bank_used": []
