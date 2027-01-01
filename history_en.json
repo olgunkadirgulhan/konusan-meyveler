@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261124-134844",
-      "format": "short",
-      "template": "recipe_crisis",
-      "topic": "keto diet",
-      "title": "Avocado thought he was safe on keto until this happened 🥑😭",
-      "date": "2026-11-24 13:50"
-    },
-    {
       "id": "short_20261124-174900",
       "format": "short",
       "template": "fruit_court_short",
@@ -959,6 +951,14 @@
       "topic": "Types of fruits at a sleepover",
       "title": "Tomato and Cucumber crashed the Fruit Sleepover 😭🍓",
       "date": "2027-01-01 18:54"
+    },
+    {
+      "id": "short_20270101-204845",
+      "format": "short",
+      "template": "identity_crisis",
+      "topic": "pumpkin spice season",
+      "title": "Strawberry found out she's not a real berry in Fall 😭☕",
+      "date": "2027-01-01 21:56"
     }
   ],
   "bank_used": []
