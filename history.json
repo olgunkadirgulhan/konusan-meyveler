@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-094851",
-      "format": "short",
-      "template": "meyve_mahkemesi",
-      "topic": "ofiste öğle yemeği",
-      "title": "Ofiste Öğle Yemeği Mahkemesi! Meyveler Birbirine Girdi ⚖️🥑",
-      "date": "2026-11-22 09:55"
-    },
-    {
       "id": "short_20261122-141646",
       "format": "short",
       "template": "tarif_krizi",
@@ -959,6 +951,14 @@
       "topic": "sosyal medya",
       "title": "Çilek fenomenliği bırakıyor! Sosyal medya yalanı patladı 🍓🍌",
       "date": "2026-12-31 19:26"
+    },
+    {
+      "id": "short_20270101-131210",
+      "format": "short",
+      "template": "meyve_mahkemesi",
+      "topic": "Meyveli pastaya süs seçilme heyecanı",
+      "title": "Çilek ve Avokado Pasta İçi Kavgası! Mahkemede Şok Karar 🍓🥑",
+      "date": "2027-01-01 15:36"
     }
   ],
   "bank_used": [
