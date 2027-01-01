@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261122-175842",
-      "format": "short",
-      "template": "pazar_tezgahi",
-      "topic": "kayınvalide geliyor",
-      "title": "Kayınvalide baskınına karşı hangi meyve korur? 🍋🌶️",
-      "date": "2026-11-22 18:03"
-    },
-    {
       "id": "short_20261123-095151",
       "format": "short",
       "template": "buzdolabi",
@@ -959,6 +951,14 @@
       "topic": "diyetisyen randevusu",
       "title": "Diyet Listesi İçin Pazara Gelen Müşterinin Seçimi! 🥒🥑",
       "date": "2027-01-01 19:00"
+    },
+    {
+      "id": "short_20270101-194921",
+      "format": "short",
+      "template": "tarif_krizi",
+      "topic": "Meteoroloji haberlerini izleyip panikleyen meyveler",
+      "title": "Karpuz ve Limon Panikte! 🍉🍋",
+      "date": "2027-01-01 21:18"
     }
   ],
   "bank_used": [
