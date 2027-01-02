@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261123-095151",
-      "format": "short",
-      "template": "buzdolabi",
-      "topic": "meyve salatası seçmeleri",
-      "title": "Meyve Salatası Seçmelerinde Avokadonun Şok Sonu! 🥑🍓",
-      "date": "2026-11-23 09:57"
-    },
-    {
       "id": "short_20261123-140735",
       "format": "short",
       "template": "anlatiyor",
@@ -959,6 +951,14 @@
       "topic": "Meteoroloji haberlerini izleyip panikleyen meyveler",
       "title": "Karpuz ve Limon Panikte! 🍉🍋",
       "date": "2027-01-01 21:18"
+    },
+    {
+      "id": "short_20270102-094831",
+      "format": "short",
+      "template": "buzdolabi",
+      "topic": "ilk buluşma",
+      "title": "Avokado ilk buluşmaya hazırlanıyor! Soğan şoku 🥑🧅",
+      "date": "2027-01-02 11:51"
     }
   ],
   "bank_used": [
