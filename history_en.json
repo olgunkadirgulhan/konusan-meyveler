@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261124-174900",
-      "format": "short",
-      "template": "fruit_court_short",
-      "topic": "Black Friday shopping",
-      "title": "Strawberry Sues Avocado Over Black Friday Shopping 🍓⚖️",
-      "date": "2026-11-24 17:50"
-    },
-    {
       "id": "short_20261124-204909",
       "format": "short",
       "template": "roast",
@@ -959,6 +951,14 @@
       "topic": "pumpkin spice season",
       "title": "Strawberry found out she's not a real berry in Fall 😭☕",
       "date": "2027-01-01 21:56"
+    },
+    {
+      "id": "short_20270102-134838",
+      "format": "short",
+      "template": "grocery_aisle",
+      "topic": "the dentist appointment",
+      "title": "Strawberry and Lemon Lost to an Onion at the Market 🧅😭",
+      "date": "2027-01-02 14:59"
     }
   ],
   "bank_used": []
